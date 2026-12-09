@@ -1,0 +1,6 @@
+Build NoteNest, a fully functional Digital Notes Sharing Platform for university students, based on the attached Stitch design.
+Use React, TypeScript and Tailwind CSS. Preserve the Archive Noir theme: warm paper (#F5F0E7), deep oxblood (#511D2B), ink-black (#252322), muted brass (#B99A62) and stone borders (#D9D0C3).
+Implement Browse Notes, Upload Notes, Note Details and My Library in this exact sequence, along with Login/Sign Up, Home, Moderator Review and Manage Subjects & Units.
+Make search, filters, navigation, bookmarks, note details, PDF upload and validation, moderator approval/rejection, editable subjects/semesters/units and Unit Coverage functional.
+Add the AI Study Assistant with Summarize, Key Concepts, Definitions and Revision Questions, connected to Gemini securely using a server-side API key.
+Use realistic Indian engineering notes and persistent demo data. Ensure every visible button works, the application is responsive, and all core user flows are tested. Do not create a static mockup or replace the supplied design with a generic dashboard. You can hotlink images from the html

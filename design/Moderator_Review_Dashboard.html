@@ -1,0 +1,458 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteNest — Moderator Review Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1878ce2472e44897===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'oxblood': '#511D2B',
+        'brass': '#B99A62',
+        'on-brass': '#271900',
+        'brass-container': '#F5EAD4',
+        'on-brass-container': '#412D00',
+        'stone': '#D9D0C3',
+        'success': '#2B5B3F',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3EFE7',
+        'on-success-container': '#163B25',
+        'warning': '#8F5B14',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FBF0DC',
+        'on-warning-container': '#4D2F05',
+        'light-primary': '#511D2B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6E3543',
+        'light-on-primary-container': '#FFECEE',
+        'light-secondary': '#745A29',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F5EAD4',
+        'light-on-secondary-container': '#412D00',
+        'light-tertiary': '#524345',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F3DDE0',
+        'light-on-tertiary-container': '#3A2D2F',
+        'light-error': '#9E2A2B',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#F9E2E2',
+        'light-on-error-container': '#5C1314',
+        'light-background': '#F5F0E7',
+        'light-on-background': '#252322',
+        'light-surface': '#F5F0E7',
+        'light-surface-dim': '#E5DDD0',
+        'light-surface-bright': '#FCF9F2',
+        'light-surface-container-lowest': '#FCF9F2',
+        'light-surface-container-low': '#EFE9DF',
+        'light-surface-container': '#E9E2D6',
+        'light-surface-container-high': '#E1D9CB',
+        'light-surface-container-highest': '#D9D0C3',
+        'light-on-surface': '#252322',
+        'light-surface-variant': '#E7DFD3',
+        'light-on-surface-variant': '#57524C',
+        'light-outline': '#6B655D',
+        'light-outline-variant': '#D9D0C3',
+        'light-inverse-surface': '#252322',
+        'light-inverse-on-surface': '#F5F0E7',
+        'light-inverse-primary': '#E296A6',
+        'dark-primary': '#E296A6',
+        'dark-on-primary': '#390918',
+        'dark-primary-container': '#511D2B',
+        'dark-on-primary-container': '#FFECEE',
+        'dark-secondary': '#E4C286',
+        'dark-on-secondary': '#271900',
+        'dark-secondary-container': '#5A4313',
+        'dark-on-secondary-container': '#FFEFD7',
+        'dark-tertiary': '#D6C1C4',
+        'dark-on-tertiary': '#24181B',
+        'dark-tertiary-container': '#524345',
+        'dark-on-tertiary-container': '#F3DDE0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1817',
+        'dark-on-background': '#EFE9DF',
+        'dark-surface': '#1A1817',
+        'dark-surface-dim': '#1A1817',
+        'dark-surface-bright': '#32302B',
+        'dark-surface-container-lowest': '#141211',
+        'dark-surface-container-low': '#22201E',
+        'dark-surface-container': '#282523',
+        'dark-surface-container-high': '#32302B',
+        'dark-surface-container-highest': '#3D3A35',
+        'dark-on-surface': '#EFE9DF',
+        'dark-surface-variant': '#3A3632',
+        'dark-on-surface-variant': '#CAC6BE',
+        'dark-outline': '#949089',
+        'dark-outline-variant': '#494740',
+        'dark-inverse-surface': '#EFE9DF',
+        'dark-inverse-on-surface': '#252322',
+        'dark-inverse-primary': '#511D2B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['42px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,400&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col md:flex-row">
+    <!-- Role-Based Moderator Oxblood Sidebar (Desktop) -->
+    <aside class="hidden md:flex md:w-[260px] shrink-0 bg-oxblood text-light-on-primary flex-col justify-between sticky top-0 h-screen border-r border-oxblood z-30">
+      <div class="flex flex-col gap-gutter-lg p-gutter-lg">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm pb-gutter-md border-b border-light-on-primary/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass rounded">
+          <svg width="30" height="30" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="24" height="22" rx="4" fill="#FCF9F2" fill-opacity="0.12" stroke="#B99A62" stroke-width="1.2"></rect>
+            <path d="M8 9.5C8 8.95 8.45 8.5 9 8.5H13.5V19.5H9C8.45 19.5 8 19.05 8 18.5V9.5Z" fill="#FCF9F2"></path>
+            <path d="M14.5 8.5H19C19.55 8.5 20 8.95 20 9.5V18.5C20 19.05 19.55 19.5 19 19.5H14.5V8.5Z" fill="#B99A62"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary leading-none">NoteNest</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-brass mt-0.5">Moderator Portal</span>
+          </div>
+        </a>
+        <nav aria-label="Moderator navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../browse-notes/BrowseNotes.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">library_books</span>
+            <span data-design-text-token="label-lg">Browse Notes</span>
+          </a>
+          <a href="../moderator-review/ModeratorReview.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary border-l-2 border-brass font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px] text-brass" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg">Moderator Review</span>
+          </a>
+          <a href="../manage-curriculum/ManageSubjectsUnits.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px] shrink-0" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-md">Manage Subjects &amp; Units</span>
+          </a>
+        </nav>
+      </div>
+      <div class="p-gutter-lg border-t border-light-on-primary/15 flex flex-col gap-gutter-sm">
+        <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-brass-container text-on-brass-container font-label text-label-sm self-start">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified_user</span>
+          <span>Class Rep · Moderator</span>
+        </span>
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-brass text-on-brass flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">KV</div>
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary leading-tight">Kavya Iyer</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary/75 leading-tight">CSE Class Rep</span>
+            </div>
+          </div>
+          <a href="../login/LoginSignUp.html" aria-label="Sign out" title="Sign out" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-primary/75 hover:text-light-on-primary hover:bg-light-primary-container/60 transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Mobile Oxblood Header (< 768px) -->
+    <header class="md:hidden sticky top-0 z-30 bg-oxblood text-light-on-primary border-b border-light-on-primary/15">
+      <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm rounded">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="24" height="22" rx="4" fill="#FCF9F2" fill-opacity="0.12" stroke="#B99A62" stroke-width="1.2"></rect>
+            <path d="M8 9.5C8 8.95 8.45 8.5 9 8.5H13.5V19.5H9C8.45 19.5 8 19.05 8 18.5V9.5Z" fill="#FCF9F2"></path>
+            <path d="M14.5 8.5H19C19.55 8.5 20 8.95 20 9.5V18.5C20 19.05 19.55 19.5 19 19.5H14.5V8.5Z" fill="#B99A62"></path>
+          </svg>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-none">NoteNest · Moderator</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-on-primary/25 text-light-on-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden border-t border-light-on-primary/15 bg-oxblood px-gutter-md py-gutter-md flex-col gap-gutter-xs">
+        <a href="../home-dashboard/HomeDashboard.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Home</a>
+        <a href="../browse-notes/BrowseNotes.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Browse Notes</a>
+        <a href="../moderator-review/ModeratorReview.html" aria-current="page" class="px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary border-l-2 border-brass font-label text-label-lg">Moderator Review</a>
+        <a href="../manage-curriculum/ManageSubjectsUnits.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Manage Subjects &amp; Units</a>
+        <a href="../login/LoginSignUp.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/75 font-label text-label-md border-t border-light-on-primary/15 mt-gutter-xs pt-gutter-sm">Sign out</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 max-w-[1120px] w-full mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Moderator Review Dashboard</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Verify student submissions for clarity and syllabus accuracy, and resolve flagged reports.</p>
+      </div>
+
+      <!-- Queue Tabs -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full flex flex-col gap-gutter-lg">
+        <div role="tablist" aria-label="Moderator queues" class="flex items-center gap-gutter-lg border-b border-light-outline-variant">
+          <button role="tab" id="tab-pending" aria-selected="true" aria-controls="panel-pending" class="mod-tab pb-gutter-sm border-b-2 border-light-primary text-light-primary font-label text-label-lg">
+            Pending Notes (3)
+          </button>
+          <button role="tab" id="tab-reports" aria-selected="false" aria-controls="panel-reports" class="mod-tab pb-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg">
+            Reports Queue (2)
+          </button>
+        </div>
+
+        <!-- Pending Notes Panel -->
+        <div role="tabpanel" id="panel-pending" aria-labelledby="tab-pending" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Pending Queue List (7 cols) -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <!-- Item 1 -->
+            <article class="review-item bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Programming in Java · Semester 1 · Unit 4</span>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Exception Handling &amp; Custom Exceptions in Java</h2>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Submitted by <strong>Vikramaditya Rao</strong> · 19 Oct 2026 · 1.5 MB PDF</span>
+                </div>
+                <span class="status-pill inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm shrink-0">Pending</span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" class="mod-preview-btn px-gutter-sm py-gutter-xs rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md" data-doc="Exception Handling &amp; Custom Exceptions in Java">Preview Note</button>
+                <button type="button" class="mod-approve-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">Approve</button>
+                <button type="button" class="mod-reject-toggle px-gutter-md py-gutter-xs rounded border border-light-error text-light-error hover:bg-light-error-container font-label text-label-md">Reject</button>
+              </div>
+
+              <!-- Rejection Reason Field -->
+              <div class="reject-box hidden flex-col gap-gutter-xs pt-gutter-xs">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Rejection reason (sent to contributor)</span>
+                  <input type="text" placeholder="e.g., Pages 3–5 are blurry; please re-scan in higher contrast." class="reject-input w-full px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+                </label>
+                <div class="flex justify-end">
+                  <button type="button" class="confirm-reject-btn px-gutter-md py-gutter-xs rounded bg-light-error text-light-on-error font-label text-label-sm">Confirm Rejection</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="review-item bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Digital Electronics · Semester 1 · Unit 3</span>
+                  <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">SR, JK &amp; D Flip-Flops Excitation Tables</h2>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Submitted by <strong>Priya Deshmukh</strong> · 18 Oct 2026 · 2.1 MB PDF</span>
+                </div>
+                <span class="status-pill inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm shrink-0">Pending</span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <button type="button" class="mod-preview-btn px-gutter-sm py-gutter-xs rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md" data-doc="SR, JK &amp; D Flip-Flops Excitation Tables">Preview Note</button>
+                <button type="button" class="mod-approve-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">Approve</button>
+                <button type="button" class="mod-reject-toggle px-gutter-md py-gutter-xs rounded border border-light-error text-light-error hover:bg-light-error-container font-label text-label-md">Reject</button>
+              </div>
+
+              <div class="reject-box hidden flex-col gap-gutter-xs pt-gutter-xs">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Rejection reason (sent to contributor)</span>
+                  <input type="text" placeholder="e.g., Missing excitation table for T flip-flop." class="reject-input w-full px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+                </label>
+                <div class="flex justify-end">
+                  <button type="button" class="confirm-reject-btn px-gutter-md py-gutter-xs rounded bg-light-error text-light-on-error font-label text-label-sm">Confirm Rejection</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 3 (Already Reviewed Example showing Approved/Rejected clarity) -->
+            <article class="review-item bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Linear Algebra · Semester 1 · Unit 2</span>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Vector Spaces &amp; Linear Independence</h2>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Submitted by <strong>Karthik Subramanian</strong> · 17 Oct 2026</span>
+                </div>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">Approved</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- Moderator Preview Pane (5 cols) -->
+          <aside aria-label="Submission preview" class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md sticky top-20">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+              <h2 id="mod-preview-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Preview: Exception Handling &amp; Custom Exceptions</h2>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">PDF · 10 pages</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm min-h-[260px]">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Page 1 · Quality Check</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Covers <code class="font-mono text-mono-sm">try-catch-finally</code> blocks, checked vs unchecked exceptions, <code class="font-mono text-mono-sm">throws</code> clause, and custom exception subclasses.</p>
+              <div class="bg-light-surface-container-low rounded p-gutter-sm font-mono text-mono-sm text-light-on-surface-variant">
+                class InvalidMarksException extends Exception {<br>
+                  InvalidMarksException(String msg) { super(msg); }<br>
+                }
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Reports Queue Panel -->
+        <div role="tabpanel" id="panel-reports" aria-labelledby="tab-reports" class="hidden flex-col gap-gutter-md">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Reported</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Digital Electronics · Unit 1</span>
+              </div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Boolean Algebra &amp; K-Map Simplification</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-error">Report reason: &#34;Page 4 K-map diagram is cropped on the right edge.&#34;</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <button type="button" class="px-gutter-md py-gutter-xs rounded border border-light-outline-variant font-label text-label-md">Dismiss Report</button>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded bg-light-error text-light-on-error font-label text-label-md">Unpublish Note</button>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Reported</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Foundations of AI · Unit 2</span>
+              </div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Uninformed Search Strategies (BFS &amp; DFS)</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-error">Report reason: &#34;Tagged as Unit 2, but content belongs to Unit 3.&#34;</p>
+            </div>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <button type="button" class="px-gutter-md py-gutter-xs rounded border border-light-outline-variant font-label text-label-md">Fix Unit Tag</button>
+              <button type="button" class="px-gutter-md py-gutter-xs rounded bg-light-error text-light-on-error font-label text-label-md">Unpublish Note</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const open = !mobileNav.classList.contains('hidden');
+          mobileNav.classList.toggle('hidden', open);
+          mobileNav.classList.toggle('flex', !open);
+        });
+      }
+
+      const tabs = document.querySelectorAll('.mod-tab');
+      const panelPending = document.getElementById('panel-pending');
+      const panelReports = document.getElementById('panel-reports');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          tabs.forEach((t) => {
+            t.classList.remove('border-light-primary', 'text-light-primary');
+            t.classList.add('border-transparent', 'text-light-on-surface-variant');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('border-light-primary', 'text-light-primary');
+          tab.classList.remove('border-transparent', 'text-light-on-surface-variant');
+          tab.setAttribute('aria-selected', 'true');
+          const isPending = tab.id === 'tab-pending';
+          panelPending.classList.toggle('hidden', !isPending);
+          panelReports.classList.toggle('hidden', isPending);
+          panelReports.classList.toggle('flex', !isPending);
+        });
+      });
+
+      document.querySelectorAll('.mod-preview-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.getElementById('mod-preview-title').textContent = `Preview: ${btn.getAttribute('data-doc')}`;
+        });
+      });
+
+      document.querySelectorAll('.mod-approve-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.review-item');
+          const pill = card.querySelector('.status-pill');
+          pill.textContent = 'Approved';
+          pill.className = 'status-pill inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0';
+          card.querySelector('.reject-box').classList.add('hidden');
+        });
+      });
+
+      document.querySelectorAll('.mod-reject-toggle').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const box = btn.closest('.review-item').querySelector('.reject-box');
+          box.classList.toggle('hidden');
+          box.classList.toggle('flex');
+        });
+      });
+
+      document.querySelectorAll('.confirm-reject-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const card = btn.closest('.review-item');
+          const pill = card.querySelector('.status-pill');
+          pill.textContent = 'Rejected';
+          pill.className = 'status-pill inline-flex items-center px-gutter-sm py-0.5 rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm shrink-0';
+          card.querySelector('.reject-box').classList.add('hidden');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

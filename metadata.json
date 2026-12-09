@@ -1,0 +1,8 @@
+{
+  "name": "HACKATHON",
+  "description": "NoteNest — Peer-verified Digital Notes Sharing Platform for GLA University with Unit Coverage Gap Finder, File-Signature Verification, Class Rep Review, and Gemini AI Study Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

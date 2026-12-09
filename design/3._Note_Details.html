@@ -1,0 +1,796 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteNest — Note Details</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1878ce2472e44897===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'oxblood': '#511D2B',
+        'brass': '#B99A62',
+        'on-brass': '#271900',
+        'brass-container': '#F5EAD4',
+        'on-brass-container': '#412D00',
+        'stone': '#D9D0C3',
+        'success': '#2B5B3F',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3EFE7',
+        'on-success-container': '#163B25',
+        'warning': '#8F5B14',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FBF0DC',
+        'on-warning-container': '#4D2F05',
+        'light-primary': '#511D2B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6E3543',
+        'light-on-primary-container': '#FFECEE',
+        'light-secondary': '#745A29',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F5EAD4',
+        'light-on-secondary-container': '#412D00',
+        'light-tertiary': '#524345',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F3DDE0',
+        'light-on-tertiary-container': '#3A2D2F',
+        'light-error': '#9E2A2B',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#F9E2E2',
+        'light-on-error-container': '#5C1314',
+        'light-background': '#F5F0E7',
+        'light-on-background': '#252322',
+        'light-surface': '#F5F0E7',
+        'light-surface-dim': '#E5DDD0',
+        'light-surface-bright': '#FCF9F2',
+        'light-surface-container-lowest': '#FCF9F2',
+        'light-surface-container-low': '#EFE9DF',
+        'light-surface-container': '#E9E2D6',
+        'light-surface-container-high': '#E1D9CB',
+        'light-surface-container-highest': '#D9D0C3',
+        'light-on-surface': '#252322',
+        'light-surface-variant': '#E7DFD3',
+        'light-on-surface-variant': '#57524C',
+        'light-outline': '#6B655D',
+        'light-outline-variant': '#D9D0C3',
+        'light-inverse-surface': '#252322',
+        'light-inverse-on-surface': '#F5F0E7',
+        'light-inverse-primary': '#E296A6',
+        'dark-primary': '#E296A6',
+        'dark-on-primary': '#390918',
+        'dark-primary-container': '#511D2B',
+        'dark-on-primary-container': '#FFECEE',
+        'dark-secondary': '#E4C286',
+        'dark-on-secondary': '#271900',
+        'dark-secondary-container': '#5A4313',
+        'dark-on-secondary-container': '#FFEFD7',
+        'dark-tertiary': '#D6C1C4',
+        'dark-on-tertiary': '#24181B',
+        'dark-tertiary-container': '#524345',
+        'dark-on-tertiary-container': '#F3DDE0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1817',
+        'dark-on-background': '#EFE9DF',
+        'dark-surface': '#1A1817',
+        'dark-surface-dim': '#1A1817',
+        'dark-surface-bright': '#32302B',
+        'dark-surface-container-lowest': '#141211',
+        'dark-surface-container-low': '#22201E',
+        'dark-surface-container': '#282523',
+        'dark-surface-container-high': '#32302B',
+        'dark-surface-container-highest': '#3D3A35',
+        'dark-on-surface': '#EFE9DF',
+        'dark-surface-variant': '#3A3632',
+        'dark-on-surface-variant': '#CAC6BE',
+        'dark-outline': '#949089',
+        'dark-outline-variant': '#494740',
+        'dark-inverse-surface': '#EFE9DF',
+        'dark-inverse-on-surface': '#252322',
+        'dark-inverse-primary': '#511D2B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['42px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,400&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col md:flex-row">
+    <!-- Persistent Oxblood Primary Sidebar (Desktop) -->
+    <aside class="hidden md:flex md:w-[260px] shrink-0 bg-oxblood text-light-on-primary flex-col justify-between sticky top-0 h-screen border-r border-oxblood z-30">
+      <div class="flex flex-col gap-gutter-lg p-gutter-lg">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm pb-gutter-md border-b border-light-on-primary/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass rounded">
+          <svg width="30" height="30" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="24" height="22" rx="4" fill="#FCF9F2" fill-opacity="0.12" stroke="#B99A62" stroke-width="1.2"></rect>
+            <path d="M8 9.5C8 8.95 8.45 8.5 9 8.5H13.5V19.5H9C8.45 19.5 8 19.05 8 18.5V9.5Z" fill="#FCF9F2"></path>
+            <path d="M14.5 8.5H19C19.55 8.5 20 8.95 20 9.5V18.5C20 19.05 19.55 19.5 19 19.5H14.5V8.5Z" fill="#B99A62"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary leading-none">NoteNest</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary/80 mt-0.5">Find it. Trust it. Learn it.</span>
+          </div>
+        </a>
+        <nav aria-label="Primary student navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../browse-notes/BrowseNotes.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary border-l-2 border-brass font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px] text-brass" aria-hidden="true">library_books</span>
+            <span data-design-text-token="label-lg">Browse Notes</span>
+          </a>
+          <a href="../my-library/MyLibrary.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bookmarks</span>
+            <span data-design-text-token="label-lg">My Library</span>
+          </a>
+          <a href="../upload-notes/UploadNotes.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">upload_file</span>
+            <span data-design-text-token="label-lg">Upload Notes</span>
+          </a>
+        </nav>
+      </div>
+      <div class="p-gutter-lg border-t border-light-on-primary/15 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-9 h-9 rounded-full bg-brass text-on-brass flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">AM</div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary leading-tight">Aarav Mehta</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary/75 leading-tight">B.Tech CSE · Sem 1</span>
+          </div>
+        </div>
+        <a href="../login/LoginSignUp.html" aria-label="Sign out" title="Sign out" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-primary/75 hover:text-light-on-primary hover:bg-light-primary-container/60 transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Mobile Oxblood Header (< 768px) -->
+    <header class="md:hidden sticky top-0 z-30 bg-oxblood text-light-on-primary border-b border-light-on-primary/15">
+      <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm rounded">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="24" height="22" rx="4" fill="#FCF9F2" fill-opacity="0.12" stroke="#B99A62" stroke-width="1.2"></rect>
+            <path d="M8 9.5C8 8.95 8.45 8.5 9 8.5H13.5V19.5H9C8.45 19.5 8 19.05 8 18.5V9.5Z" fill="#FCF9F2"></path>
+            <path d="M14.5 8.5H19C19.55 8.5 20 8.95 20 9.5V18.5C20 19.05 19.55 19.5 19 19.5H14.5V8.5Z" fill="#B99A62"></path>
+          </svg>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-none">NoteNest</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-on-primary/25 text-light-on-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden border-t border-light-on-primary/15 bg-oxblood px-gutter-md py-gutter-md flex-col gap-gutter-xs">
+        <a href="../home-dashboard/HomeDashboard.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Home</a>
+        <a href="../browse-notes/BrowseNotes.html" aria-current="page" class="px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary border-l-2 border-brass font-label text-label-lg">Browse Notes</a>
+        <a href="../my-library/MyLibrary.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">My Library</a>
+        <a href="../upload-notes/UploadNotes.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Upload Notes</a>
+        <a href="../login/LoginSignUp.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/75 font-label text-label-md border-t border-light-on-primary/15 mt-gutter-xs pt-gutter-sm">Sign out</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 max-w-[1120px] w-full mx-auto px-gutter-md md:px-gutter-xl py-gutter-lg flex flex-col gap-gutter-lg">
+      <!-- Breadcrumb / Back -->
+      <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+        <a href="../browse-notes/BrowseNotes.html" class="inline-flex items-center gap-gutter-xs text-light-on-surface-variant hover:text-light-primary font-label text-label-lg shrink-0 whitespace-nowrap">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Browse Notes</span>
+        </a>
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container shrink-0 whitespace-nowrap">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Approved by Class Rep</span>
+        </span>
+      </div>
+
+      <!-- Note Header & Primary Actions -->
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant border-t-2 border-t-brass rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+            <span id="note-breadcrumb" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Programming in Java · Semester 1 · Unit 2</span>
+            <h1 id="note-title-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Object-Oriented Principles &amp; Interfaces in Java</h1>
+            <p id="note-description-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Comprehensive Unit 2 lecture notes covering inheritance, method overriding, runtime polymorphism, abstract classes, and interfaces with solved Java code examples.</p>
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs text-body-sm text-light-on-surface-variant">
+              <span class="inline-flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">person</span>
+                <span>Contributed by <strong id="note-contributor-name" class="text-light-on-surface">Rohan Kulkarni</strong> (<span id="note-contributor-dept">B.Tech CSE</span>)</span>
+              </span>
+              <span id="note-file-meta" class="font-mono text-mono-sm tabular-nums">14 pages · 1.8 MB · 18 Oct 2026</span>
+            </div>
+            <div id="note-tags-list" class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
+              <span class="px-gutter-sm py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">#java</span>
+              <span class="px-gutter-sm py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">#oop</span>
+              <span class="px-gutter-sm py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">#interfaces</span>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+            <button id="edit-meta-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit</span>
+              <span data-design-text-token="label-lg">Edit</span>
+            </button>
+            <button id="save-lib-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary font-label text-label-lg transition-colors duration-state-change">
+              <span id="save-lib-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">bookmark_border</span>
+              <span id="save-lib-label" data-design-text-token="label-lg">Save to My Library</span>
+            </button>
+            <button id="download-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+              <span data-design-text-token="label-lg">Download PDF</span>
+            </button>
+            <button id="report-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant hover:text-light-error font-label text-label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">flag</span>
+              <span data-design-text-token="label-md">Report Note</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Edit Saved Confirmation Banner -->
+        <div id="edit-saved-banner" role="status" class="hidden bg-success-container text-on-success-container rounded px-gutter-md py-gutter-xs items-center gap-gutter-xs font-label text-label-md">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+          <span>Changes saved to note metadata.</span>
+        </div>
+
+        <!-- Inline Edit Metadata Form -->
+        <form id="edit-meta-form" novalidate class="hidden border-t border-light-outline-variant pt-gutter-md flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+            <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Note Title *</span>
+              <input id="edit-title" type="text" class="w-full px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+            </label>
+            <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Description</span>
+              <textarea id="edit-desc" rows="2" class="w-full px-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface"></textarea>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Subject *</span>
+              <input id="edit-subject" type="text" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+            </label>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Semester *</span>
+                <input id="edit-semester" type="text" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Unit *</span>
+                <input id="edit-unit" type="text" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+              </label>
+            </div>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Tags (comma-separated)</span>
+              <input id="edit-tags" type="text" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+            </label>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Contributor</span>
+                <input id="edit-contributor" type="text" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Department</span>
+                <input id="edit-dept" type="text" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+              </label>
+            </div>
+          </div>
+          <span id="err-edit-meta" role="alert" class="hidden font-body text-body-sm text-light-error">Title, Subject, Semester, and Unit are required.</span>
+          <div class="flex items-center justify-end gap-gutter-sm">
+            <button id="cancel-edit-btn" type="button" class="px-gutter-md py-gutter-xs rounded border border-light-outline-variant font-label text-label-md text-light-on-surface">Cancel</button>
+            <button type="submit" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">Save Changes</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Two-Column Workspace: PDF Preview (7 cols) + AI Study Assistant Panel (5 cols) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <!-- PDF Preview Area -->
+        <section aria-label="PDF document preview" class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+          <div class="px-gutter-md py-gutter-sm bg-light-surface-container-low border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-xs">
+            <span id="pdf-filename-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface truncate">Java_Unit2_OOP_Interfaces.pdf</span>
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <button id="prev-page" type="button" aria-label="Previous page" class="w-7 h-7 rounded border border-light-outline-variant bg-light-surface-container-lowest inline-flex items-center justify-center text-light-on-surface">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+              </button>
+              <span id="page-indicator" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">Page 1 / 14</span>
+              <button id="next-page" type="button" aria-label="Next page" class="w-7 h-7 rounded border border-light-outline-variant bg-light-surface-container-lowest inline-flex items-center justify-center text-light-on-surface">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="p-gutter-lg bg-light-surface-container min-h-[480px] flex justify-center">
+            <div id="pdf-page-content" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-xl w-full max-w-xl flex flex-col gap-gutter-md shadow-sm">
+              <div class="border-b border-light-outline-variant pb-gutter-sm flex items-center justify-between">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">CS102 · UNIT 2 LECTURE NOTES</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Page 1</span>
+              </div>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">2.1 Inheritance &amp; Method Overriding</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Inheritance allows a subclass to acquire properties and methods of a superclass using the <code class="font-mono text-mono-md bg-light-surface-container-low px-1 rounded">extends</code> keyword. Runtime polymorphism is achieved when a superclass reference invokes an overridden method.</p>
+              <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md font-mono text-mono-md text-light-on-surface">
+                class Shape {<br>
+                  double area() { return 0; }<br>
+                }<br>
+                class Circle extends Shape {<br>
+                  double r = 5;<br>
+                  @Override double area() { return Math.PI * r * r; }<br>
+                }
+              </div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">2.2 Abstract Classes vs Interfaces</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Use an <strong>abstract class</strong> when sharing state (fields) across closely related classes. Use an <strong>interface</strong> to define a capability contract across unrelated classes (supports multiple inheritance).</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Clearly Separated AI Study Assistant Panel (Study Aid, NOT a Chatbot) -->
+        <aside aria-labelledby="ai-aid-heading" class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-8 h-8 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_stories</span>
+              </div>
+              <div>
+                <h2 id="ai-aid-heading" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">AI Study Assistant</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Structured revision aid for this note</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Explicit PDF Grounding Indicator -->
+          <div class="bg-brass-container/70 border border-brass/40 rounded px-gutter-sm py-gutter-xs flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-on-brass-container shrink-0" aria-hidden="true">picture_as_pdf</span>
+            <span id="ai-pdf-source" data-design-text-token="label-sm" class="font-label text-label-sm text-on-brass-container truncate">Based on selected PDF: Java_Unit2_OOP_Interfaces.pdf</span>
+          </div>
+
+          <!-- 4 Study Action Buttons -->
+          <div class="grid grid-cols-1 gap-gutter-xs" role="tablist" aria-label="Study aid modes">
+            <button type="button" data-ai-mode="summary" aria-selected="true" class="ai-mode-btn text-left px-gutter-sm py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-md flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">summarize</span>
+              <span>Summarize this note</span>
+            </button>
+            <button type="button" data-ai-mode="explain" aria-selected="false" class="ai-mode-btn text-left px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lightbulb</span>
+              <span>Explain key concepts simply</span>
+            </button>
+            <button type="button" data-ai-mode="definitions" aria-selected="false" class="ai-mode-btn text-left px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">menu_book</span>
+              <span>Extract important definitions</span>
+            </button>
+            <button type="button" data-ai-mode="questions" aria-selected="false" class="ai-mode-btn text-left px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-md flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">quiz</span>
+              <span>Generate revision questions</span>
+            </button>
+          </div>
+
+          <!-- Structured Study Aid Output Card -->
+          <div id="ai-output" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Unit 2 Executive Summary</span>
+            <ul class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+              <li><strong>Inheritance (extends):</strong> Enables code reuse by creating specialized subclasses from a base class.</li>
+              <li><strong>Dynamic Method Dispatch:</strong> Java resolves overridden methods at runtime based on the actual object type, not the reference type.</li>
+              <li><strong>Interfaces vs Abstract Classes:</strong> Interfaces define pure behavior contracts (100% abstract pre-Java 8) and allow multiple inheritance.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Report Note Modal -->
+    <div id="report-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="report-title">
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg max-w-md w-full p-gutter-lg flex flex-col gap-gutter-md shadow-xl">
+        <h2 id="report-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Report Note</h2>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Let your class moderator know if there is an issue with this document.</p>
+        <select id="report-reason" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface">
+          <option>Blurry or unreadable pages</option>
+          <option>Wrong subject or unit tagged</option>
+          <option>Incomplete syllabus coverage</option>
+        </select>
+        <div class="flex justify-end gap-gutter-sm">
+          <button id="cancel-report" type="button" class="px-gutter-md py-gutter-xs rounded border border-light-outline-variant font-label text-label-md">Cancel</button>
+          <button id="submit-report" type="button" class="px-gutter-md py-gutter-xs rounded bg-light-error text-light-on-error font-label text-label-md">Submit Report</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const open = !mobileNav.classList.contains('hidden');
+          mobileNav.classList.toggle('hidden', open);
+          mobileNav.classList.toggle('flex', !open);
+        });
+      }
+
+      const NOTES_DB = {
+        'java-unit2': {
+          subject: 'Programming in Java',
+          semester: 'Semester 1',
+          unit: 'Unit 2',
+          title: 'Object-Oriented Principles & Interfaces in Java',
+          description: 'Comprehensive Unit 2 lecture notes covering inheritance, method overriding, runtime polymorphism, abstract classes, and interfaces with solved Java code examples.',
+          contributor: 'Rohan Kulkarni',
+          dept: 'B.Tech CSE',
+          pages: 14,
+          size: '1.8 MB',
+          date: '18 Oct 2026',
+          filename: 'Java_Unit2_OOP_Interfaces.pdf',
+          tags: ['java', 'oop', 'interfaces'],
+          pdfHtml: `
+            <div class="border-b border-light-outline-variant pb-gutter-sm flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary">CS102 · UNIT 2 LECTURE NOTES</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">Page 1</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-light-on-surface">2.1 Inheritance &amp; Method Overriding</h2>
+            <p class="font-body text-body-md text-light-on-surface">Inheritance allows a subclass to acquire properties and methods of a superclass using the <code class="font-mono text-mono-md bg-light-surface-container-low px-1 rounded">extends</code> keyword. Runtime polymorphism is achieved when a superclass reference invokes an overridden method.</p>
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md font-mono text-mono-md text-light-on-surface">
+              class Shape {<br>&nbsp;&nbsp;double area() { return 0; }<br>}<br>class Circle extends Shape {<br>&nbsp;&nbsp;double r = 5;<br>&nbsp;&nbsp;@Override double area() { return Math.PI * r * r; }<br>}
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">2.2 Abstract Classes vs Interfaces</h3>
+            <p class="font-body text-body-md text-light-on-surface">Use an <strong>abstract class</strong> when sharing state (fields) across closely related classes. Use an <strong>interface</strong> to define a capability contract across unrelated classes (supports multiple inheritance).</p>
+          `,
+          ai: {
+            summary: `<span class="font-label text-label-md text-light-primary">Unit 2 Executive Summary</span>
+              <ul class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li><strong>Inheritance (extends):</strong> Enables code reuse by creating specialized subclasses from a base class.</li>
+                <li><strong>Dynamic Method Dispatch:</strong> Java resolves overridden methods at runtime based on the actual object type.</li>
+                <li><strong>Interfaces vs Abstract Classes:</strong> Interfaces define behavior contracts and support multiple inheritance.</li>
+              </ul>`,
+            explain: `<span class="font-label text-label-md text-light-primary">Plain-English Concept Breakdown</span>
+              <p class="font-body text-body-md text-light-on-surface">Think of an <strong>Abstract Class</strong> as a half-built blueprint for a family of vehicles (all share an engine, but each steers differently). Think of an <strong>Interface</strong> as a driver's license capability—unrelated things like a Car, Drone, or Boat can all implement <code class="font-mono text-mono-sm">Navigable</code>.</p>`,
+            definitions: `<span class="font-label text-label-md text-light-primary">Key Exam Definitions</span>
+              <dl class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+                <div><dt class="font-semibold">Polymorphism</dt><dd class="text-light-on-surface-variant">Ability of a single interface or method call to behave differently based on the runtime object.</dd></div>
+                <div><dt class="font-semibold">super keyword</dt><dd class="text-light-on-surface-variant">Reference variable used to invoke immediate parent class constructors or overridden methods.</dd></div>
+              </dl>`,
+            questions: `<span class="font-label text-label-md text-light-primary">Practice Revision Questions (5 Marks)</span>
+              <ol class="list-decimal pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li>Compare abstract classes and interfaces with a Java code example.</li>
+                <li>Explain how dynamic method dispatch achieves runtime polymorphism.</li>
+                <li>Why does Java disallow multiple inheritance of classes but allow it for interfaces?</li>
+              </ol>`
+          }
+        },
+        'linalg-unit3': {
+          subject: 'Linear Algebra',
+          semester: 'Semester 1',
+          unit: 'Unit 3',
+          title: 'Eigenvalues, Eigenvectors & Diagonalization',
+          description: 'Step-by-step derivation of characteristic polynomials, algebraic vs geometric multiplicity, and orthogonal diagonalization of symmetric matrices.',
+          contributor: 'Ananya Deshmukh',
+          dept: 'B.Tech CSE',
+          pages: 19,
+          size: '2.4 MB',
+          date: '16 Oct 2026',
+          filename: 'LinearAlgebra_Unit3_Eigenvalues.pdf',
+          tags: ['linear-algebra', 'eigenvalues', 'diagonalization'],
+          pdfHtml: `
+            <div class="border-b border-light-outline-variant pb-gutter-sm flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary">MA101 · UNIT 3 LECTURE NOTES</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">Page 1</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-light-on-surface">3.1 Characteristic Equation &amp; Eigenvalues</h2>
+            <p class="font-body text-body-md text-light-on-surface">For an n × n matrix A, a scalar λ is an eigenvalue if there exists a non-zero vector v such that <strong>Av = λv</strong>. This is equivalent to solving <strong>det(A − λI) = 0</strong>.</p>
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md font-mono text-mono-md text-light-on-surface">
+              (A − λI)v = 0  ⇒  Nullspace(A − λI) ≠ {0}
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">3.2 Diagonalization Criterion</h3>
+            <p class="font-body text-body-md text-light-on-surface">A matrix A is diagonalizable (A = PDP⁻¹) if and only if it has n linearly independent eigenvectors.</p>
+          `,
+          ai: {
+            summary: `<span class="font-label text-label-md text-light-primary">Unit 3 Executive Summary</span>
+              <ul class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li><strong>Eigenvalues (λ):</strong> Found by solving the characteristic polynomial det(A − λI) = 0.</li>
+                <li><strong>Eigenspaces:</strong> Nullspace of (A − λI) gives all eigenvectors corresponding to λ.</li>
+                <li><strong>Diagonalization:</strong> Possible when geometric multiplicity equals algebraic multiplicity for every eigenvalue.</li>
+              </ul>`,
+            explain: `<span class="font-label text-label-md text-light-primary">Plain-English Concept Breakdown</span>
+              <p class="font-body text-body-md text-light-on-surface">Most vectors get rotated when you multiply them by a matrix A. <strong>Eigenvectors</strong> are the special directions that only get stretched or shrunk—never rotated—by a factor of <strong>λ (the eigenvalue)</strong>.</p>`,
+            definitions: `<span class="font-label text-label-md text-light-primary">Key Exam Definitions</span>
+              <dl class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+                <div><dt class="font-semibold">Algebraic Multiplicity</dt><dd class="text-light-on-surface-variant">Number of times λ appears as a root of the characteristic polynomial.</dd></div>
+                <div><dt class="font-semibold">Geometric Multiplicity</dt><dd class="text-light-on-surface-variant">Dimension of the eigenspace Null(A − λI).</dd></div>
+              </dl>`,
+            questions: `<span class="font-label text-label-md text-light-primary">Practice Revision Questions (5 Marks)</span>
+              <ol class="list-decimal pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li>Find the eigenvalues and eigenvectors of a 2×2 symmetric matrix and verify orthogonality.</li>
+                <li>State and prove the condition for a matrix A to be diagonalizable.</li>
+                <li>Compute A⁵ using diagonalization A = PDP⁻¹.</li>
+              </ol>`
+          }
+        },
+        'electronics-unit1': {
+          subject: 'Digital Electronics',
+          semester: 'Semester 1',
+          unit: 'Unit 1',
+          title: 'Boolean Algebra, Logic Gates & K-Map Simplification',
+          description: 'Complete Unit 1 guide to De Morgan’s laws, SOP/POS canonical forms, and 3-variable & 4-variable Karnaugh map minimization with don’t-care conditions.',
+          contributor: 'Siddharth Rao',
+          dept: 'B.Tech ECE',
+          pages: 11,
+          size: '1.2 MB',
+          date: '14 Oct 2026',
+          filename: 'DigitalElectronics_Unit1_KMaps.pdf',
+          tags: ['boolean-algebra', 'k-maps', 'logic-gates'],
+          pdfHtml: `
+            <div class="border-b border-light-outline-variant pb-gutter-sm flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary">EC104 · UNIT 1 LECTURE NOTES</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">Page 1</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-light-on-surface">1.1 De Morgan’s Theorems &amp; Universal Gates</h2>
+            <p class="font-body text-body-md text-light-on-surface">NAND and NOR are universal gates because any Boolean expression can be implemented using only NAND gates or only NOR gates.</p>
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md font-mono text-mono-md text-light-on-surface">
+              (A · B)' = A' + B'   |   (A + B)' = A' · B'
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">1.2 Karnaugh Map Grouping Rules</h3>
+            <p class="font-body text-body-md text-light-on-surface">Group adjacent 1s in powers of 2 (1, 2, 4, 8) using Gray code ordering, wrapping around edges to form prime implicants.</p>
+          `,
+          ai: {
+            summary: `<span class="font-label text-label-md text-light-primary">Unit 1 Executive Summary</span>
+              <ul class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li><strong>Universal Gates:</strong> NAND and NOR can realize AND, OR, and NOT operations.</li>
+                <li><strong>Canonical Forms:</strong> Sum of Products (SOP) uses minterms; Product of Sums (POS) uses maxterms.</li>
+                <li><strong>K-Maps:</strong> Visual minimization method using Gray code adjacency and don't-care (X) cells.</li>
+              </ul>`,
+            explain: `<span class="font-label text-label-md text-light-primary">Plain-English Concept Breakdown</span>
+              <p class="font-body text-body-md text-light-on-surface">A <strong>Karnaugh Map</strong> is a truth table folded into a grid so that neighboring cells differ by only one bit. Drawing larger boxes around groups of 1s cancels out changing variables, giving you the simplest possible circuit.</p>`,
+            definitions: `<span class="font-label text-label-md text-light-primary">Key Exam Definitions</span>
+              <dl class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+                <div><dt class="font-semibold">Prime Implicant</dt><dd class="text-light-on-surface-variant">A product term obtained by combining the maximum possible number of adjacent squares in a K-map.</dd></div>
+                <div><dt class="font-semibold">Don't-Care Condition (X)</dt><dd class="text-light-on-surface-variant">Input combinations whose output does not affect circuit behavior and can be grouped as 1 or 0 for simplification.</dd></div>
+              </dl>`,
+            questions: `<span class="font-label text-label-md text-light-primary">Practice Revision Questions (5 Marks)</span>
+              <ol class="list-decimal pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li>Simplify F(A,B,C,D) = Σm(0,1,2,5,8,9,10) + d(3,7) using a 4-variable K-map.</li>
+                <li>Implement a full adder using only NAND gates.</li>
+                <li>Explain why Gray code is used for labeling K-map rows and columns.</li>
+              </ol>`
+          }
+        },
+        'ai-unit4': {
+          subject: 'Foundations of AI',
+          semester: 'Semester 1',
+          unit: 'Unit 4',
+          title: 'Informed Search, Heuristics & A* Algorithm',
+          description: 'Detailed comparison of Greedy Best-First Search and A* Search, admissibility and consistency of heuristics, and worked 8-puzzle examples.',
+          contributor: 'Meera Nair',
+          dept: 'B.Tech CSE',
+          pages: 16,
+          size: '2.1 MB',
+          date: '12 Oct 2026',
+          filename: 'FoundationsAI_Unit4_AStar.pdf',
+          tags: ['ai', 'a-star', 'heuristics'],
+          pdfHtml: `
+            <div class="border-b border-light-outline-variant pb-gutter-sm flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary">CS108 · UNIT 4 LECTURE NOTES</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant">Page 1</span>
+            </div>
+            <h2 class="font-headline text-headline-sm text-light-on-surface">4.1 A* Evaluation Function</h2>
+            <p class="font-body text-body-md text-light-on-surface">A* combines the actual path cost from the start node <strong>g(n)</strong> and the estimated cost to the goal <strong>h(n)</strong> to minimize total estimated cost.</p>
+            <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md font-mono text-mono-md text-light-on-surface">
+              f(n) = g(n) + h(n)
+            </div>
+            <h3 class="font-title text-title-md text-light-on-surface">4.2 Admissibility &amp; Optimality</h3>
+            <p class="font-body text-body-md text-light-on-surface">A heuristic h(n) is <strong>admissible</strong> if it never overestimates the true cost to reach the goal: 0 ≤ h(n) ≤ h*(n).</p>
+          `,
+          ai: {
+            summary: `<span class="font-label text-label-md text-light-primary">Unit 4 Executive Summary</span>
+              <ul class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li><strong>f(n) = g(n) + h(n):</strong> Balances cost already spent with estimated remaining cost.</li>
+                <li><strong>Admissible Heuristic:</strong> Guarantees A* tree search finds the optimal path.</li>
+                <li><strong>Consistent Heuristic:</strong> Satisfies triangle inequality h(n) ≤ c(n,n') + h(n'), guaranteeing optimality in graph search.</li>
+              </ul>`,
+            explain: `<span class="font-label text-label-md text-light-primary">Plain-English Concept Breakdown</span>
+              <p class="font-body text-body-md text-light-on-surface"><strong>Greedy search</strong> only looks at how close you seem to the exit, which can lead to dead ends. <strong>A*</strong> remembers how far you've already walked <em>plus</em> the straight-line estimate to the exit, so it never wastes steps on a bad detour.</p>`,
+            definitions: `<span class="font-label text-label-md text-light-primary">Key Exam Definitions</span>
+              <dl class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface">
+                <div><dt class="font-semibold">Admissible Heuristic</dt><dd class="text-light-on-surface-variant">A heuristic function that never overestimates the actual minimum cost to the goal.</dd></div>
+                <div><dt class="font-semibold">Consistent (Monotonic)</dt><dd class="text-light-on-surface-variant">A heuristic where f(n) is non-decreasing along any path.</dd></div>
+              </dl>`,
+            questions: `<span class="font-label text-label-md text-light-primary">Practice Revision Questions (5 Marks)</span>
+              <ol class="list-decimal pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface">
+                <li>Trace A* search on an 8-puzzle using Manhattan distance as h(n).</li>
+                <li>Prove that every consistent heuristic is also admissible.</li>
+                <li>Compare Greedy Best-First Search and A* in terms of completeness and optimality.</li>
+              </ol>`
+          }
+        }
+      };
+
+      let currentKey = 'java-unit2';
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const noteParam = params.get('note');
+        if (noteParam && NOTES_DB[noteParam]) currentKey = noteParam;
+      } catch (e) {}
+
+      let noteState = JSON.parse(JSON.stringify(NOTES_DB[currentKey]));
+      let page = 1;
+      let currentAiMode = 'summary';
+
+      function renderNote() {
+        document.getElementById('note-breadcrumb').textContent = `${noteState.subject} · ${noteState.semester} · ${noteState.unit}`;
+        document.getElementById('note-title-heading').textContent = noteState.title;
+        document.getElementById('note-description-text').textContent = noteState.description;
+        document.getElementById('note-contributor-name').textContent = noteState.contributor;
+        document.getElementById('note-contributor-dept').textContent = noteState.dept;
+        document.getElementById('note-file-meta').textContent = `${noteState.pages} pages · ${noteState.size} · ${noteState.date}`;
+        document.getElementById('pdf-filename-label').textContent = noteState.filename;
+        document.getElementById('ai-pdf-source').textContent = `Based on selected PDF: ${noteState.filename}`;
+        document.getElementById('pdf-page-content').innerHTML = noteState.pdfHtml;
+        document.getElementById('page-indicator').textContent = `Page ${page} / ${noteState.pages}`;
+        document.getElementById('ai-output').innerHTML = noteState.ai[currentAiMode];
+        document.getElementById('note-tags-list').innerHTML = noteState.tags.map(t =>
+          `<span class="px-gutter-sm py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant font-mono text-mono-sm text-light-on-surface-variant">#${t}</span>`
+        ).join('');
+      }
+
+      renderNote();
+
+      // Inline Edit Metadata Controls
+      const editBtn = document.getElementById('edit-meta-btn');
+      const editForm = document.getElementById('edit-meta-form');
+      const cancelEditBtn = document.getElementById('cancel-edit-btn');
+      const savedBanner = document.getElementById('edit-saved-banner');
+      const errEdit = document.getElementById('err-edit-meta');
+
+      editBtn.addEventListener('click', () => {
+        document.getElementById('edit-title').value = noteState.title;
+        document.getElementById('edit-desc').value = noteState.description;
+        document.getElementById('edit-subject').value = noteState.subject;
+        document.getElementById('edit-semester').value = noteState.semester;
+        document.getElementById('edit-unit').value = noteState.unit;
+        document.getElementById('edit-tags').value = noteState.tags.join(', ');
+        document.getElementById('edit-contributor').value = noteState.contributor;
+        document.getElementById('edit-dept').value = noteState.dept;
+        savedBanner.classList.add('hidden');
+        savedBanner.classList.remove('flex');
+        editForm.classList.remove('hidden');
+        editForm.classList.add('flex');
+      });
+
+      cancelEditBtn.addEventListener('click', () => {
+        errEdit.classList.add('hidden');
+        editForm.classList.add('hidden');
+        editForm.classList.remove('flex');
+      });
+
+      editForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('edit-title').value.trim();
+        const desc = document.getElementById('edit-desc').value.trim();
+        const subject = document.getElementById('edit-subject').value.trim();
+        const semester = document.getElementById('edit-semester').value.trim();
+        const unit = document.getElementById('edit-unit').value.trim();
+        const tagsRaw = document.getElementById('edit-tags').value.trim();
+        const contributor = document.getElementById('edit-contributor').value.trim();
+        const dept = document.getElementById('edit-dept').value.trim();
+
+        if (!title || !subject || !semester || !unit) {
+          errEdit.classList.remove('hidden');
+          return;
+        }
+        errEdit.classList.add('hidden');
+        noteState.title = title;
+        noteState.description = desc || noteState.description;
+        noteState.subject = subject;
+        noteState.semester = semester;
+        noteState.unit = unit;
+        noteState.tags = tagsRaw ? tagsRaw.split(',').map(s => s.trim().replace(/^#/, '')).filter(Boolean) : [];
+        if (contributor) noteState.contributor = contributor;
+        if (dept) noteState.dept = dept;
+
+        renderNote();
+        editForm.classList.add('hidden');
+        editForm.classList.remove('flex');
+        savedBanner.classList.remove('hidden');
+        savedBanner.classList.add('flex');
+      });
+
+      const saveBtn = document.getElementById('save-lib-btn');
+      const saveIcon = document.getElementById('save-lib-icon');
+      const saveLabel = document.getElementById('save-lib-label');
+      saveBtn.addEventListener('click', () => {
+        const saved = saveIcon.textContent.trim() === 'bookmark';
+        saveIcon.textContent = saved ? 'bookmark_border' : 'bookmark';
+        saveLabel.textContent = saved ? 'Save to My Library' : 'Saved in My Library';
+        saveBtn.classList.toggle('bg-light-surface-variant', !saved);
+        saveBtn.classList.toggle('text-light-primary', !saved);
+      });
+
+      const aiOutput = document.getElementById('ai-output');
+      document.querySelectorAll('.ai-mode-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.ai-mode-btn').forEach((b) => {
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+          btn.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          btn.setAttribute('aria-selected', 'true');
+          currentAiMode = btn.getAttribute('data-ai-mode');
+          aiOutput.innerHTML = noteState.ai[currentAiMode];
+        });
+      });
+
+      const pageInd = document.getElementById('page-indicator');
+      document.getElementById('prev-page').addEventListener('click', () => { if (page > 1) { page--; pageInd.textContent = `Page ${page} / ${noteState.pages}`; } });
+      document.getElementById('next-page').addEventListener('click', () => { if (page < noteState.pages) { page++; pageInd.textContent = `Page ${page} / ${noteState.pages}`; } });
+
+      const reportModal = document.getElementById('report-modal');
+      document.getElementById('report-btn').addEventListener('click', () => reportModal.classList.remove('hidden'));
+      document.getElementById('cancel-report').addEventListener('click', () => reportModal.classList.add('hidden'));
+      document.getElementById('submit-report').addEventListener('click', () => {
+        reportModal.classList.add('hidden');
+        document.getElementById('report-btn').textContent = 'Reported';
+      });
+    })();
+  </script>
+
+
+</body></html>

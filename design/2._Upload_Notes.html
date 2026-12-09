@@ -1,0 +1,774 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteNest — Upload Notes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1878ce2472e44897===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'oxblood': '#511D2B',
+        'brass': '#B99A62',
+        'on-brass': '#271900',
+        'brass-container': '#F5EAD4',
+        'on-brass-container': '#412D00',
+        'stone': '#D9D0C3',
+        'success': '#2B5B3F',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3EFE7',
+        'on-success-container': '#163B25',
+        'warning': '#8F5B14',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FBF0DC',
+        'on-warning-container': '#4D2F05',
+        'light-primary': '#511D2B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6E3543',
+        'light-on-primary-container': '#FFECEE',
+        'light-secondary': '#745A29',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F5EAD4',
+        'light-on-secondary-container': '#412D00',
+        'light-tertiary': '#524345',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F3DDE0',
+        'light-on-tertiary-container': '#3A2D2F',
+        'light-error': '#9E2A2B',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#F9E2E2',
+        'light-on-error-container': '#5C1314',
+        'light-background': '#F5F0E7',
+        'light-on-background': '#252322',
+        'light-surface': '#F5F0E7',
+        'light-surface-dim': '#E5DDD0',
+        'light-surface-bright': '#FCF9F2',
+        'light-surface-container-lowest': '#FCF9F2',
+        'light-surface-container-low': '#EFE9DF',
+        'light-surface-container': '#E9E2D6',
+        'light-surface-container-high': '#E1D9CB',
+        'light-surface-container-highest': '#D9D0C3',
+        'light-on-surface': '#252322',
+        'light-surface-variant': '#E7DFD3',
+        'light-on-surface-variant': '#57524C',
+        'light-outline': '#6B655D',
+        'light-outline-variant': '#D9D0C3',
+        'light-inverse-surface': '#252322',
+        'light-inverse-on-surface': '#F5F0E7',
+        'light-inverse-primary': '#E296A6',
+        'dark-primary': '#E296A6',
+        'dark-on-primary': '#390918',
+        'dark-primary-container': '#511D2B',
+        'dark-on-primary-container': '#FFECEE',
+        'dark-secondary': '#E4C286',
+        'dark-on-secondary': '#271900',
+        'dark-secondary-container': '#5A4313',
+        'dark-on-secondary-container': '#FFEFD7',
+        'dark-tertiary': '#D6C1C4',
+        'dark-on-tertiary': '#24181B',
+        'dark-tertiary-container': '#524345',
+        'dark-on-tertiary-container': '#F3DDE0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1817',
+        'dark-on-background': '#EFE9DF',
+        'dark-surface': '#1A1817',
+        'dark-surface-dim': '#1A1817',
+        'dark-surface-bright': '#32302B',
+        'dark-surface-container-lowest': '#141211',
+        'dark-surface-container-low': '#22201E',
+        'dark-surface-container': '#282523',
+        'dark-surface-container-high': '#32302B',
+        'dark-surface-container-highest': '#3D3A35',
+        'dark-on-surface': '#EFE9DF',
+        'dark-surface-variant': '#3A3632',
+        'dark-on-surface-variant': '#CAC6BE',
+        'dark-outline': '#949089',
+        'dark-outline-variant': '#494740',
+        'dark-inverse-surface': '#EFE9DF',
+        'dark-inverse-on-surface': '#252322',
+        'dark-inverse-primary': '#511D2B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['42px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,400&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col md:flex-row">
+    <!-- Persistent Oxblood Primary Sidebar (Desktop) -->
+    <aside class="hidden md:flex md:w-[260px] shrink-0 bg-oxblood text-light-on-primary flex-col justify-between sticky top-0 h-screen border-r border-oxblood z-30">
+      <div class="flex flex-col gap-gutter-lg p-gutter-lg">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm pb-gutter-md border-b border-light-on-primary/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass rounded">
+          <svg width="30" height="30" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="24" height="22" rx="4" fill="#FCF9F2" fill-opacity="0.12" stroke="#B99A62" stroke-width="1.2"></rect>
+            <path d="M8 9.5C8 8.95 8.45 8.5 9 8.5H13.5V19.5H9C8.45 19.5 8 19.05 8 18.5V9.5Z" fill="#FCF9F2"></path>
+            <path d="M14.5 8.5H19C19.55 8.5 20 8.95 20 9.5V18.5C20 19.05 19.55 19.5 19 19.5H14.5V8.5Z" fill="#B99A62"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary leading-none">NoteNest</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary/80 mt-0.5">Find it. Trust it. Learn it.</span>
+          </div>
+        </a>
+        <nav aria-label="Primary student navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../browse-notes/BrowseNotes.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">library_books</span>
+            <span data-design-text-token="label-lg">Browse Notes</span>
+          </a>
+          <a href="../my-library/MyLibrary.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bookmarks</span>
+            <span data-design-text-token="label-lg">My Library</span>
+          </a>
+          <a href="../upload-notes/UploadNotes.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary border-l-2 border-brass font-label text-label-lg">
+            <span class="material-symbols-outlined text-[18px] text-brass" aria-hidden="true">upload_file</span>
+            <span data-design-text-token="label-lg">Upload Notes</span>
+          </a>
+        </nav>
+      </div>
+      <div class="p-gutter-lg border-t border-light-on-primary/15 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-9 h-9 rounded-full bg-brass text-on-brass flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">AM</div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary leading-tight">Aarav Mehta</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary/75 leading-tight">B.Tech CSE · Sem 1</span>
+          </div>
+        </div>
+        <a href="../login/LoginSignUp.html" aria-label="Sign out" title="Sign out" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-primary/75 hover:text-light-on-primary hover:bg-light-primary-container/60 transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Mobile Oxblood Header (< 768px) -->
+    <header class="md:hidden sticky top-0 z-30 bg-oxblood text-light-on-primary border-b border-light-on-primary/15">
+      <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm rounded">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="24" height="22" rx="4" fill="#FCF9F2" fill-opacity="0.12" stroke="#B99A62" stroke-width="1.2"></rect>
+            <path d="M8 9.5C8 8.95 8.45 8.5 9 8.5H13.5V19.5H9C8.45 19.5 8 19.05 8 18.5V9.5Z" fill="#FCF9F2"></path>
+            <path d="M14.5 8.5H19C19.55 8.5 20 8.95 20 9.5V18.5C20 19.05 19.55 19.5 19 19.5H14.5V8.5Z" fill="#B99A62"></path>
+          </svg>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-none">NoteNest</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-on-primary/25 text-light-on-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden border-t border-light-on-primary/15 bg-oxblood px-gutter-md py-gutter-md flex-col gap-gutter-xs">
+        <a href="../home-dashboard/HomeDashboard.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Home</a>
+        <a href="../browse-notes/BrowseNotes.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Browse Notes</a>
+        <a href="../my-library/MyLibrary.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">My Library</a>
+        <a href="../upload-notes/UploadNotes.html" aria-current="page" class="px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary border-l-2 border-brass font-label text-label-lg">Upload Notes</a>
+        <a href="../login/LoginSignUp.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/75 font-label text-label-md border-t border-light-on-primary/15 mt-gutter-xs pt-gutter-sm">Sign out</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 max-w-3xl w-full mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Upload Notes</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Share clear, well-organized PDF notes with your batchmates.</p>
+      </div>
+
+      <!-- Review Policy Banner -->
+      <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+        <span class="material-symbols-outlined text-light-primary text-[22px] shrink-0" aria-hidden="true">verified_user</span>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Quality &amp; Trust Review</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">All submissions are reviewed by your class representative or department moderator before becoming public to ensure readability and accurate unit tagging.</p>
+        </div>
+      </div>
+
+      <!-- Gap Finder Preselection Notice (shown when navigated from Unit Coverage) -->
+      <div id="preselect-banner" class="hidden bg-brass-container border border-brass/50 rounded-md p-gutter-md items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-on-brass-container text-[20px]" aria-hidden="true">find_in_page</span>
+          <span id="preselect-text" data-design-text-token="body-sm" class="font-body text-body-sm text-on-brass-container">Preselected from Notes Gap Finder</span>
+        </div>
+      </div>
+
+      <!-- Guided Upload Form -->
+      <form id="upload-form" novalidate class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- PDF Drag & Drop Zone -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">PDF Document</span>
+          <div id="dropzone" tabindex="0" role="button" aria-label="Select PDF file to upload" class="border-2 border-dashed border-light-outline-variant hover:border-light-primary rounded-md p-gutter-xl bg-light-surface flex flex-col items-center text-center gap-gutter-sm cursor-pointer transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-light-primary text-[36px]" aria-hidden="true">picture_as_pdf</span>
+            <p data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Drag and drop your PDF here, or click to select</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">PDF up to 25 MB · Clear scans or typed lecture notes</p>
+            <input id="file-input" type="file" accept=".pdf" class="sr-only">
+          </div>
+
+          <!-- Selected File & Upload Progress -->
+          <div id="file-progress-card" class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="material-symbols-outlined text-light-primary text-[22px] shrink-0" aria-hidden="true">description</span>
+                <div class="flex flex-col min-w-0">
+                  <span id="file-name" data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface truncate">Java_Unit2_OOP_Interfaces.pdf</span>
+                  <span id="file-size" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">1.8 MB · Ready</span>
+                </div>
+              </div>
+              <span id="progress-pct" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums shrink-0">100%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="progress-bar" class="h-full bg-light-primary rounded-full" style="width: 100%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Metadata Fields -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Note Title *</span>
+            <input id="note-title" type="text" placeholder="e.g., Object-Oriented Principles &amp; Interfaces in Java" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <span id="err-title" role="alert" class="hidden font-body text-body-sm text-light-error">Please give your notes a clear title so students know what topic is covered.</span>
+          </label>
+
+          <!-- Searchable Subject Combobox + Add New Subject -->
+          <div class="md:col-span-2 flex flex-col gap-gutter-xs relative">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <label for="subject-search-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Subject *</label>
+              <button id="toggle-add-subject-btn" type="button" class="font-label text-label-sm text-light-primary hover:underline">+ Add new subject</button>
+            </div>
+            <div class="relative">
+              <input id="subject-search-input" type="text" autocomplete="off" placeholder="Search or select subject…" aria-expanded="false" aria-controls="subject-dropdown" class="w-full px-gutter-md py-gutter-sm pr-9 rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">expand_more</span>
+              <input id="note-subject" type="hidden" value>
+              <div id="subject-dropdown" role="listbox" class="hidden absolute left-0 right-0 mt-1 max-h-56 overflow-y-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg z-20 py-1"></div>
+            </div>
+            <span id="err-subject" role="alert" class="hidden font-body text-body-sm text-light-error">Please choose or add the subject for these notes.</span>
+
+            <!-- Inline Add New Subject Panel -->
+            <div id="inline-add-subject" class="hidden mt-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex-col gap-gutter-sm">
+              <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Add New Subject</span>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                <input id="new-subj-name" type="text" placeholder="Subject name (e.g., Operating Systems)" class="sm:col-span-2 px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+                <input id="new-subj-code" type="text" placeholder="Code (e.g., CS201)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+              </div>
+              <span id="err-inline-subj" class="hidden font-body text-body-sm text-light-error">Please enter a subject name.</span>
+              <div class="flex justify-end gap-gutter-xs">
+                <button id="cancel-inline-subj" type="button" class="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant font-label text-label-sm">Cancel</button>
+                <button id="save-inline-subj" type="button" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-sm">Save &amp; Select</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <!-- Dynamic Semester -->
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <label for="note-semester" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Semester *</label>
+                <button id="toggle-add-sem-btn" type="button" class="font-label text-label-sm text-light-primary hover:underline">+ Add semester</button>
+              </div>
+              <select id="note-semester" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary">
+                <option value>Select semester…</option>
+              </select>
+              <div id="inline-add-sem" class="hidden mt-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-sm flex-col gap-gutter-xs">
+                <input id="new-sem-name" type="text" placeholder="e.g., Semester 4" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+                <div class="flex justify-end gap-gutter-xs">
+                  <button id="cancel-inline-sem" type="button" class="px-gutter-sm py-0.5 rounded border border-light-outline-variant font-label text-label-sm">Cancel</button>
+                  <button id="save-inline-sem" type="button" class="px-gutter-sm py-0.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">Add</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Dynamic Unit -->
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <label for="note-unit" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Unit *</label>
+                <button id="toggle-add-unit-btn" type="button" class="font-label text-label-sm text-light-primary hover:underline">+ Add new unit</button>
+              </div>
+              <select id="note-unit" class="w-full px-gutter-sm py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary">
+                <option value>Select unit…</option>
+              </select>
+              <span id="err-unit" role="alert" class="hidden font-body text-body-sm text-light-error">Please select or add a unit.</span>
+              <div id="inline-add-unit" class="hidden mt-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-sm flex-col gap-gutter-xs">
+                <div class="grid grid-cols-3 gap-gutter-xs">
+                  <input id="new-unit-num" type="text" placeholder="Unit 5" class="px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+                  <input id="new-unit-topic" type="text" placeholder="Unit topic name" class="col-span-2 px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+                </div>
+                <div class="flex justify-end gap-gutter-xs">
+                  <button id="cancel-inline-unit" type="button" class="px-gutter-sm py-0.5 rounded border border-light-outline-variant font-label text-label-sm">Cancel</button>
+                  <button id="save-inline-unit" type="button" class="px-gutter-sm py-0.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">Add Unit</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Short Description</span>
+            <textarea id="note-desc" rows="3" placeholder="Briefly describe what chapters, theorems, or lab exercises are included…" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+          </label>
+
+          <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Tags</span>
+            <input id="note-tags" type="text" placeholder="e.g., java, interfaces, exam-prep, solved-examples" class="w-full px-gutter-md py-gutter-sm rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <a href="../home-dashboard/HomeDashboard.html" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg">Cancel</a>
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+            <span data-design-text-token="label-lg">Submit for Review</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Success State -->
+      <section id="upload-success" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl text-center flex-col items-center gap-gutter-md">
+        <div class="w-12 h-12 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">check_circle</span>
+        </div>
+        <span role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+          <span>Pending Review</span>
+        </span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Your notes are submitted for review.</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">A class representative will verify the PDF and unit details shortly. You will receive a notification once it is approved.</p>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="upload-another-btn" type="button" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant text-light-on-surface font-label text-label-lg">Upload Another</button>
+          <a href="../browse-notes/BrowseNotes.html" class="px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg">Browse Notes</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const open = !mobileNav.classList.contains('hidden');
+          mobileNav.classList.toggle('hidden', open);
+          mobileNav.classList.toggle('flex', !open);
+        });
+      }
+
+      const STORAGE_KEY = 'notenest_curriculum_v1';
+      const DEFAULT_DATA = {
+        semesters: ['Semester 1', 'Semester 2', 'Semester 3'],
+        subjects: [
+          {
+            id: 'java',
+            name: 'Programming in Java',
+            code: 'CS102',
+            semesters: ['Semester 1', 'Semester 2'],
+            units: {
+              'Semester 1': [
+                { num: 'Unit 1', name: 'Java Fundamentals & Control Flow' },
+                { num: 'Unit 2', name: 'OOP Principles & Interfaces' },
+                { num: 'Unit 3', name: 'Packages & Collections' },
+                { num: 'Unit 4', name: 'Exception Handling' }
+              ],
+              'Semester 2': [
+                { num: 'Unit 1', name: 'Multithreading & Concurrency' }
+              ]
+            }
+          },
+          {
+            id: 'linalg',
+            name: 'Linear Algebra',
+            code: 'MA101',
+            semesters: ['Semester 1'],
+            units: {
+              'Semester 1': [
+                { num: 'Unit 1', name: 'Systems of Linear Equations' },
+                { num: 'Unit 2', name: 'Vector Spaces & Linear Independence' },
+                { num: 'Unit 3', name: 'Eigenvalues & Diagonalization' }
+              ]
+            }
+          },
+          {
+            id: 'electronics',
+            name: 'Digital Electronics',
+            code: 'EC104',
+            semesters: ['Semester 1'],
+            units: {
+              'Semester 1': [
+                { num: 'Unit 1', name: 'Boolean Algebra & K-Maps' },
+                { num: 'Unit 2', name: 'Combinational Circuits' },
+                { num: 'Unit 3', name: 'Flip-Flops & Sequential Logic' }
+              ]
+            }
+          },
+          {
+            id: 'ai',
+            name: 'Foundations of AI',
+            code: 'CS108',
+            semesters: ['Semester 1', 'Semester 3'],
+            units: {
+              'Semester 1': [
+                { num: 'Unit 4', name: 'Informed Search & A*' },
+                { num: 'Unit 5', name: 'Propositional Logic' }
+              ],
+              'Semester 3': [
+                { num: 'Unit 1', name: 'Bayesian Networks' }
+              ]
+            }
+          }
+        ]
+      };
+
+      function loadCurriculum() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (parsed && Array.isArray(parsed.subjects) && Array.isArray(parsed.semesters)) return parsed;
+          }
+        } catch (e) {}
+        return JSON.parse(JSON.stringify(DEFAULT_DATA));
+      }
+
+      function saveCurriculum(data) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+        } catch (e) {}
+      }
+
+      let curriculum = loadCurriculum();
+
+      const searchInput = document.getElementById('subject-search-input');
+      const hiddenSubj = document.getElementById('note-subject');
+      const dropdown = document.getElementById('subject-dropdown');
+      const semSelect = document.getElementById('note-semester');
+      const unitSelect = document.getElementById('note-unit');
+
+      function populateSemesters(subjName, preferredSem) {
+        const subj = curriculum.subjects.find(s => s.name === subjName);
+        const sems = subj && subj.semesters.length ? subj.semesters : curriculum.semesters;
+        semSelect.innerHTML = '<option value="">Select semester…</option>' + sems.map(s => `<option value="${s}">${s}</option>`).join('');
+        if (preferredSem && sems.includes(preferredSem)) {
+          semSelect.value = preferredSem;
+        } else if (sems.length > 0) {
+          semSelect.value = sems[0];
+        }
+        populateUnits(subjName, semSelect.value);
+      }
+
+      function populateUnits(subjName, semName, preferredUnit) {
+        const subj = curriculum.subjects.find(s => s.name === subjName);
+        const units = (subj && subj.units && subj.units[semName]) ? subj.units[semName] : [];
+        unitSelect.innerHTML = '<option value="">Select unit…</option>' + units.map(u => `<option value="${u.num}">${u.num} — ${u.name}</option>`).join('');
+        if (preferredUnit) {
+          const match = units.find(u => u.num === preferredUnit || `${u.num} — ${u.name}` === preferredUnit);
+          if (match) unitSelect.value = match.num;
+        }
+      }
+
+      function selectSubject(subjName, preferredSem, preferredUnit) {
+        hiddenSubj.value = subjName;
+        searchInput.value = subjName;
+        dropdown.classList.add('hidden');
+        searchInput.setAttribute('aria-expanded', 'false');
+        document.getElementById('err-subject').classList.add('hidden');
+        populateSemesters(subjName, preferredSem);
+        if (preferredUnit) populateUnits(subjName, semSelect.value, preferredUnit);
+      }
+
+      function renderSubjectDropdown(filterText) {
+        const q = (filterText || '').trim().toLowerCase();
+        const matches = curriculum.subjects.filter(s =>
+          !q || s.name.toLowerCase().includes(q) || (s.code && s.code.toLowerCase().includes(q))
+        );
+        let html = matches.map(s => `
+          <button type="button" data-subj-option="${s.name}" class="w-full text-left px-gutter-md py-gutter-xs hover:bg-light-surface-container-low flex items-center justify-between gap-gutter-sm font-body text-body-sm text-light-on-surface">
+            <span>${s.name}</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">${s.code || ''}</span>
+          </button>
+        `).join('');
+
+        if (matches.length === 0) {
+          html += `<div class="px-gutter-md py-gutter-xs font-body text-body-sm text-light-on-surface-variant">No matching subject found.</div>`;
+        }
+        html += `
+          <button type="button" id="dropdown-add-subj" class="w-full text-left px-gutter-md py-gutter-xs border-t border-light-outline-variant text-light-primary hover:bg-light-surface-container-low font-label text-label-md flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+            <span>Add new subject${q ? `: "${filterText.trim()}"` : ''}</span>
+          </button>
+        `;
+        dropdown.innerHTML = html;
+
+        dropdown.querySelectorAll('[data-subj-option]').forEach(btn => {
+          btn.addEventListener('click', () => selectSubject(btn.getAttribute('data-subj-option')));
+        });
+        const addBtn = document.getElementById('dropdown-add-subj');
+        if (addBtn) {
+          addBtn.addEventListener('click', () => {
+            dropdown.classList.add('hidden');
+            openInlineSubjectForm(filterText.trim());
+          });
+        }
+      }
+
+      searchInput.addEventListener('focus', () => {
+        renderSubjectDropdown(searchInput.value === hiddenSubj.value ? '' : searchInput.value);
+        dropdown.classList.remove('hidden');
+        searchInput.setAttribute('aria-expanded', 'true');
+      });
+
+      searchInput.addEventListener('input', () => {
+        if (searchInput.value.trim() !== hiddenSubj.value) hiddenSubj.value = '';
+        renderSubjectDropdown(searchInput.value);
+        dropdown.classList.remove('hidden');
+        searchInput.setAttribute('aria-expanded', 'true');
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!searchInput.contains(e.target) && !dropdown.contains(e.target)) {
+          dropdown.classList.add('hidden');
+          searchInput.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      semSelect.addEventListener('change', () => {
+        populateUnits(hiddenSubj.value, semSelect.value);
+      });
+
+      // Inline Add Subject
+      const inlineSubj = document.getElementById('inline-add-subject');
+      function openInlineSubjectForm(prefillName) {
+        if (prefillName) document.getElementById('new-subj-name').value = prefillName;
+        inlineSubj.classList.remove('hidden');
+        inlineSubj.classList.add('flex');
+      }
+      document.getElementById('toggle-add-subject-btn').addEventListener('click', () => {
+        const isHidden = inlineSubj.classList.contains('hidden');
+        if (isHidden) openInlineSubjectForm('');
+        else { inlineSubj.classList.add('hidden'); inlineSubj.classList.remove('flex'); }
+      });
+      document.getElementById('cancel-inline-subj').addEventListener('click', () => {
+        inlineSubj.classList.add('hidden');
+        inlineSubj.classList.remove('flex');
+      });
+      document.getElementById('save-inline-subj').addEventListener('click', () => {
+        const name = document.getElementById('new-subj-name').value.trim();
+        const code = document.getElementById('new-subj-code').value.trim() || 'NEW';
+        const err = document.getElementById('err-inline-subj');
+        if (!name) { err.classList.remove('hidden'); return; }
+        err.classList.add('hidden');
+        const existing = curriculum.subjects.find(s => s.name.toLowerCase() === name.toLowerCase());
+        if (!existing) {
+          curriculum.subjects.push({
+            id: 'subj_' + Date.now(),
+            name,
+            code,
+            semesters: [curriculum.semesters[0] || 'Semester 1'],
+            units: { [curriculum.semesters[0] || 'Semester 1']: [] }
+          });
+          saveCurriculum(curriculum);
+        }
+        document.getElementById('new-subj-name').value = '';
+        document.getElementById('new-subj-code').value = '';
+        inlineSubj.classList.add('hidden');
+        inlineSubj.classList.remove('flex');
+        selectSubject(existing ? existing.name : name);
+      });
+
+      // Inline Add Semester
+      const inlineSem = document.getElementById('inline-add-sem');
+      document.getElementById('toggle-add-sem-btn').addEventListener('click', () => {
+        const isHidden = inlineSem.classList.contains('hidden');
+        inlineSem.classList.toggle('hidden', !isHidden);
+        inlineSem.classList.toggle('flex', isHidden);
+      });
+      document.getElementById('cancel-inline-sem').addEventListener('click', () => {
+        inlineSem.classList.add('hidden');
+        inlineSem.classList.remove('flex');
+      });
+      document.getElementById('save-inline-sem').addEventListener('click', () => {
+        const semName = document.getElementById('new-sem-name').value.trim();
+        if (!semName) return;
+        if (!curriculum.semesters.includes(semName)) curriculum.semesters.push(semName);
+        const subj = curriculum.subjects.find(s => s.name === hiddenSubj.value);
+        if (subj) {
+          if (!subj.semesters.includes(semName)) subj.semesters.push(semName);
+          if (!subj.units[semName]) subj.units[semName] = [];
+        }
+        saveCurriculum(curriculum);
+        document.getElementById('new-sem-name').value = '';
+        inlineSem.classList.add('hidden');
+        inlineSem.classList.remove('flex');
+        populateSemesters(hiddenSubj.value, semName);
+      });
+
+      // Inline Add Unit
+      const inlineUnit = document.getElementById('inline-add-unit');
+      document.getElementById('toggle-add-unit-btn').addEventListener('click', () => {
+        const isHidden = inlineUnit.classList.contains('hidden');
+        inlineUnit.classList.toggle('hidden', !isHidden);
+        inlineUnit.classList.toggle('flex', isHidden);
+      });
+      document.getElementById('cancel-inline-unit').addEventListener('click', () => {
+        inlineUnit.classList.add('hidden');
+        inlineUnit.classList.remove('flex');
+      });
+      document.getElementById('save-inline-unit').addEventListener('click', () => {
+        const num = document.getElementById('new-unit-num').value.trim();
+        const topic = document.getElementById('new-unit-topic').value.trim();
+        if (!num || !topic) return;
+        const subj = curriculum.subjects.find(s => s.name === hiddenSubj.value);
+        const sem = semSelect.value || curriculum.semesters[0] || 'Semester 1';
+        if (subj) {
+          if (!subj.units[sem]) subj.units[sem] = [];
+          subj.units[sem].push({ num, name: topic });
+          saveCurriculum(curriculum);
+          populateUnits(subj.name, sem, num);
+        } else {
+          const opt = document.createElement('option');
+          opt.value = num;
+          opt.textContent = `${num} — ${topic}`;
+          unitSelect.appendChild(opt);
+          unitSelect.value = num;
+        }
+        document.getElementById('new-unit-num').value = '';
+        document.getElementById('new-unit-topic').value = '';
+        inlineUnit.classList.add('hidden');
+        inlineUnit.classList.remove('flex');
+      });
+
+      // Initialize Semesters & Units + URL Prefill
+      populateSemesters('', '');
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const paramSubj = params.get('subject');
+        const paramSem = params.get('semester');
+        const paramUnit = params.get('unit');
+        let preselected = [];
+        if (paramSubj) {
+          const match = curriculum.subjects.find(s => s.name.toLowerCase() === paramSubj.toLowerCase());
+          if (match) {
+            selectSubject(match.name, paramSem, paramUnit);
+            preselected.push(match.name);
+            if (paramSem) preselected.push(paramSem);
+            if (paramUnit) preselected.push(paramUnit);
+          }
+        }
+        if (preselected.length > 0) {
+          const banner = document.getElementById('preselect-banner');
+          const textEl = document.getElementById('preselect-text');
+          if (banner && textEl) {
+            textEl.textContent = `Preselected from Notes Gap Finder: ${preselected.join(' · ')}`;
+            banner.classList.remove('hidden');
+            banner.classList.add('flex');
+          }
+        }
+      } catch (e) {}
+
+      const dropzone = document.getElementById('dropzone');
+      const fileInput = document.getElementById('file-input');
+      dropzone.addEventListener('click', () => fileInput.click());
+      fileInput.addEventListener('change', () => {
+        if (fileInput.files && fileInput.files[0]) {
+          const f = fileInput.files[0];
+          document.getElementById('file-name').textContent = f.name;
+          document.getElementById('file-size').textContent = `${(f.size / (1024 * 1024)).toFixed(2)} MB · Uploaded`;
+        }
+      });
+
+      const form = document.getElementById('upload-form');
+      const successBox = document.getElementById('upload-success');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('note-title').value.trim();
+        const subject = hiddenSubj.value.trim() || searchInput.value.trim();
+        const unit = unitSelect.value;
+
+        document.getElementById('err-title').classList.toggle('hidden', Boolean(title));
+        document.getElementById('err-subject').classList.toggle('hidden', Boolean(subject));
+        document.getElementById('err-unit').classList.toggle('hidden', Boolean(unit));
+
+        if (title && subject && unit) {
+          form.classList.add('hidden');
+          successBox.classList.remove('hidden');
+          successBox.classList.add('flex');
+        }
+      });
+
+      document.getElementById('upload-another-btn').addEventListener('click', () => {
+        form.reset();
+        hiddenSubj.value = '';
+        searchInput.value = '';
+        populateSemesters('', '');
+        successBox.classList.add('hidden');
+        successBox.classList.remove('flex');
+        form.classList.remove('hidden');
+      });
+    })();
+  </script>
+
+
+</body></html>

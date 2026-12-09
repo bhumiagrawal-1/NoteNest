@@ -1,0 +1,503 @@
+{
+  "user": {
+    "name": "Aarav Mehta",
+    "initials": "AM",
+    "department": "B.Tech CSE · Sem 1",
+    "email": "aarav.mehta@univ.edu.in",
+    "role": "student"
+  },
+  "curriculum": {
+    "semesters": [
+      "Semester 1",
+      "Semester 2",
+      "Semester 3"
+    ],
+    "subjects": [
+      {
+        "id": "java",
+        "name": "Programming in Java",
+        "code": "CS102",
+        "category": "Programming",
+        "semesters": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "units": {
+          "Semester 1": [
+            {
+              "num": "Unit 1",
+              "name": "Java Fundamentals & Control Flow"
+            },
+            {
+              "num": "Unit 2",
+              "name": "OOP Principles & Interfaces"
+            },
+            {
+              "num": "Unit 3",
+              "name": "Packages & Collections"
+            },
+            {
+              "num": "Unit 4",
+              "name": "Exception Handling"
+            }
+          ],
+          "Semester 2": [
+            {
+              "num": "Unit 1",
+              "name": "Multithreading & Concurrency"
+            }
+          ]
+        }
+      },
+      {
+        "id": "linalg",
+        "name": "Linear Algebra",
+        "code": "MA101",
+        "category": "Mathematics",
+        "semesters": [
+          "Semester 1"
+        ],
+        "units": {
+          "Semester 1": [
+            {
+              "num": "Unit 1",
+              "name": "Systems of Linear Equations"
+            },
+            {
+              "num": "Unit 2",
+              "name": "Vector Spaces & Linear Independence"
+            },
+            {
+              "num": "Unit 3",
+              "name": "Eigenvalues & Diagonalization"
+            }
+          ]
+        }
+      },
+      {
+        "id": "electronics",
+        "name": "Digital Electronics",
+        "code": "EC104",
+        "category": "Electronics",
+        "semesters": [
+          "Semester 1"
+        ],
+        "units": {
+          "Semester 1": [
+            {
+              "num": "Unit 1",
+              "name": "Boolean Algebra & K-Maps"
+            },
+            {
+              "num": "Unit 2",
+              "name": "Combinational Circuits"
+            },
+            {
+              "num": "Unit 3",
+              "name": "Flip-Flops & Sequential Logic"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ai",
+        "name": "Foundations of AI",
+        "code": "CS108",
+        "category": "Communication",
+        "semesters": [
+          "Semester 1",
+          "Semester 3"
+        ],
+        "units": {
+          "Semester 1": [
+            {
+              "num": "Unit 2",
+              "name": "Uninformed Search Strategies"
+            },
+            {
+              "num": "Unit 4",
+              "name": "Informed Search & A*"
+            },
+            {
+              "num": "Unit 5",
+              "name": "Propositional Logic"
+            }
+          ],
+          "Semester 3": [
+            {
+              "num": "Unit 1",
+              "name": "Bayesian Networks"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "notes": [
+    {
+      "id": "java-unit2",
+      "title": "Object-Oriented Principles & Interfaces in Java",
+      "description": "Comprehensive Unit 2 lecture notes covering inheritance, method overriding, runtime polymorphism, abstract classes, and interfaces with solved Java code examples.",
+      "subject": "Programming in Java",
+      "semester": "Semester 1",
+      "unit": "Unit 2",
+      "fileType": "PDF",
+      "filename": "Java_Unit2_OOP_Interfaces.pdf",
+      "pages": 14,
+      "size": "1.8 MB",
+      "date": "18 Oct 2026",
+      "timestamp": 1792320000000,
+      "contributor": "Rohan Kulkarni",
+      "dept": "B.Tech CSE",
+      "savesCount": 142,
+      "status": "approved",
+      "tags": [
+        "java",
+        "oop",
+        "interfaces"
+      ],
+      "snippet": "public interface Printable { void print(); } // Unit 2: Polymorphism & Dynamic Dispatch",
+      "pagesContent": [
+        {
+          "sectionTag": "CS102 · UNIT 2 LECTURE NOTES",
+          "heading": "2.1 Inheritance & Method Overriding",
+          "body": "Inheritance allows a subclass to acquire properties and methods of a superclass using the extends keyword. Runtime polymorphism is achieved when a superclass reference invokes an overridden method.",
+          "codeOrFormula": "class Shape {\n  double area() { return 0; }\n}\nclass Circle extends Shape {\n  double r = 5;\n  @Override double area() { return Math.PI * r * r; }\n}",
+          "subheading": "2.2 Abstract Classes vs Interfaces",
+          "subBody": "Use an abstract class when sharing state (fields) across closely related classes. Use an interface to define a capability contract across unrelated classes (supports multiple inheritance)."
+        },
+        {
+          "sectionTag": "CS102 · UNIT 2 LECTURE NOTES",
+          "heading": "2.3 Dynamic Method Dispatch & super Keyword",
+          "body": "In Java, method calls on overridden methods are resolved at runtime based on the actual heap object rather than the compile-time reference type. The super keyword accesses parent constructors and shadowed fields.",
+          "codeOrFormula": "interface Printable {\n  void print();\n}\nclass LabReport implements Printable {\n  public void print() { System.out.println(\"Printing lab report\"); }\n}",
+          "subheading": "2.4 Default & Static Interface Methods (Java 8+)",
+          "subBody": "Interfaces can declare default methods with concrete bodies to preserve backward compatibility without breaking existing implementing classes."
+        },
+        {
+          "sectionTag": "CS102 · UNIT 2 SOLVED LAB PROGRAMS",
+          "heading": "2.5 Multiple Inheritance via Interfaces",
+          "body": "A class in Java cannot extend more than one class due to the diamond problem, but it can implement multiple interfaces simultaneously.",
+          "codeOrFormula": "interface Exportable { void exportCSV(); }\ninterface Auditable { String auditStamp(); }\nclass Transcript implements Exportable, Auditable { ... }",
+          "subheading": "Exam Tip: Key Viva Distinctions",
+          "subBody": "Interface fields are implicitly public static final. Abstract classes may contain constructors, instance variables, and non-public methods."
+        }
+      ]
+    },
+    {
+      "id": "linalg-unit3",
+      "title": "Eigenvalues, Eigenvectors & Diagonalization",
+      "description": "Step-by-step derivation of characteristic polynomials, algebraic vs geometric multiplicity, Cayley-Hamilton theorem, and orthogonal diagonalization of symmetric matrices.",
+      "subject": "Linear Algebra",
+      "semester": "Semester 1",
+      "unit": "Unit 3",
+      "fileType": "PDF",
+      "filename": "LinearAlgebra_Unit3_Eigenvalues.pdf",
+      "pages": 11,
+      "size": "1.2 MB",
+      "date": "16 Oct 2026",
+      "timestamp": 1792147200000,
+      "contributor": "Ananya Sharma",
+      "dept": "B.Tech CSE",
+      "savesCount": 198,
+      "status": "approved",
+      "tags": [
+        "linear-algebra",
+        "eigenvalues",
+        "diagonalization"
+      ],
+      "snippet": "det(A − λI) = 0  →  P⁻¹AP = D (Diagonalization Theorem & Solved Examples)",
+      "pagesContent": [
+        {
+          "sectionTag": "MA101 · UNIT 3 LECTURE NOTES",
+          "heading": "3.1 Characteristic Equation & Eigenvalues",
+          "body": "For an n × n matrix A, a scalar λ is an eigenvalue if there exists a non-zero vector v such that Av = λv. This is equivalent to solving det(A − λI) = 0.",
+          "codeOrFormula": "(A − λI)v = 0  ⇒  Nullspace(A − λI) ≠ {0}",
+          "subheading": "3.2 Diagonalization Criterion",
+          "subBody": "A matrix A is diagonalizable (A = PDP⁻¹) if and only if it has n linearly independent eigenvectors spanning ℝⁿ."
+        },
+        {
+          "sectionTag": "MA101 · UNIT 3 SOLVED EXAMPLES",
+          "heading": "3.3 Algebraic vs Geometric Multiplicity",
+          "body": "Algebraic multiplicity AM(λ) is the multiplicity of λ as a root of det(A − λI) = 0. Geometric multiplicity GM(λ) = dim(Null(A − λI)). Always 1 ≤ GM(λ) ≤ AM(λ).",
+          "codeOrFormula": "A = [[4, 1], [2, 3]]  ⇒  (4 − λ)(3 − λ) − 2 = 0  ⇒  λ₁ = 5, λ₂ = 2",
+          "subheading": "3.4 Symmetric Matrices & Spectral Theorem",
+          "subBody": "Real symmetric matrices always have real eigenvalues and eigenvectors corresponding to distinct eigenvalues are orthogonal, allowing A = QDQᵀ."
+        }
+      ]
+    },
+    {
+      "id": "electronics-unit1",
+      "title": "Boolean Algebra & Karnaugh Map Simplification",
+      "description": "Complete Unit 1 guide to De Morgan’s laws, SOP/POS canonical forms, and 3-variable & 4-variable Karnaugh map minimization with don’t-care conditions and gate diagrams.",
+      "subject": "Digital Electronics",
+      "semester": "Semester 1",
+      "unit": "Unit 1",
+      "fileType": "PDF",
+      "filename": "DigitalElectronics_Unit1_KMaps.pdf",
+      "pages": 9,
+      "size": "960 KB",
+      "date": "14 Oct 2026",
+      "timestamp": 1791974400000,
+      "contributor": "Siddharth Nair",
+      "dept": "B.Tech ECE",
+      "savesCount": 89,
+      "status": "approved",
+      "tags": [
+        "boolean-algebra",
+        "k-maps",
+        "logic-gates"
+      ],
+      "snippet": "F(A,B,C,D) = Σm(0,2,5,7,8,10,13,15) · 4-Variable K-Map Reduction",
+      "pagesContent": [
+        {
+          "sectionTag": "EC104 · UNIT 1 LECTURE NOTES",
+          "heading": "1.1 De Morgan’s Theorems & Universal Gates",
+          "body": "NAND and NOR are universal gates because any Boolean expression (AND, OR, NOT) can be implemented using only NAND gates or only NOR gates.",
+          "codeOrFormula": "(A · B)' = A' + B'   |   (A + B)' = A' · B'",
+          "subheading": "1.2 Karnaugh Map Grouping Rules",
+          "subBody": "Group adjacent 1s in powers of 2 (1, 2, 4, 8) using Gray code ordering (00, 01, 11, 10), wrapping around edges to form prime implicants."
+        },
+        {
+          "sectionTag": "EC104 · UNIT 1 MINIMIZATION EXAMPLES",
+          "heading": "1.3 Don’t-Care Conditions & Essential Prime Implicants",
+          "body": "Don’t-care minterms d(...) represent input combinations that never occur in the system. Include X cells inside groups only if doing so yields a larger power-of-2 group.",
+          "codeOrFormula": "F(A,B,C,D) = Σm(0,2,5,7,8,10,13,15) ⇒ F = B'D' + BD = (B ⊙ D)",
+          "subheading": "1.4 SOP to NAND-NAND Realization",
+          "subBody": "Every two-level Sum-of-Products circuit maps directly to a two-level NAND-NAND gate network without changing logic polarity."
+        }
+      ]
+    },
+    {
+      "id": "ai-unit4",
+      "title": "Informed Search, A* & Heuristic Functions",
+      "description": "Detailed comparison of Greedy Best-First Search and A* Search, admissibility and consistency of heuristics, BFS vs A* trace tables, and worked 8-puzzle walkthroughs.",
+      "subject": "Foundations of AI",
+      "semester": "Semester 1",
+      "unit": "Unit 4",
+      "fileType": "Slides",
+      "filename": "FoundationsAI_Unit4_AStar.pdf",
+      "pages": 22,
+      "size": "2.4 MB",
+      "date": "12 Oct 2026",
+      "timestamp": 1791801600000,
+      "contributor": "Meera Krishnan",
+      "dept": "B.Tech CSE",
+      "savesCount": 115,
+      "status": "approved",
+      "tags": [
+        "ai",
+        "a-star",
+        "heuristics"
+      ],
+      "snippet": "f(n) = g(n) + h(n) · Admissible Heuristics & A* Optimality Proof",
+      "pagesContent": [
+        {
+          "sectionTag": "CS108 · UNIT 4 LECTURE SLIDES",
+          "heading": "4.1 A* Evaluation Function",
+          "body": "A* combines the actual path cost from the start node g(n) and the estimated cost to the goal h(n) to minimize total estimated path cost.",
+          "codeOrFormula": "f(n) = g(n) + h(n)",
+          "subheading": "4.2 Admissibility & Optimality",
+          "subBody": "A heuristic h(n) is admissible if it never overestimates the true minimum cost to reach the goal: 0 ≤ h(n) ≤ h*(n)."
+        },
+        {
+          "sectionTag": "CS108 · UNIT 4 WORKED TRACE",
+          "heading": "4.3 Consistency (Monotonicity) & 8-Puzzle Heuristics",
+          "body": "A heuristic is consistent if for every node n and successor n' generated by action a, h(n) ≤ c(n, a, n') + h(n'). Manhattan distance dominates misplaced tiles heuristic.",
+          "codeOrFormula": "h₁(n) = Misplaced Tiles  ≤  h₂(n) = Manhattan Distance  ≤  h*(n)",
+          "subheading": "4.4 Space Complexity Considerations",
+          "subBody": "Standard A* keeps all generated nodes in memory (O(bᵈ)). Iterative Deepening A* (IDA*) reduces memory to O(bd) using f-cost thresholds."
+        }
+      ]
+    },
+    {
+      "id": "ai-unit2",
+      "title": "Uninformed Search Strategies (BFS & DFS)",
+      "description": "Lecture notes on Breadth-First Search, Depth-First Search, Uniform Cost Search, Iterative Deepening, and completeness/optimality comparisons.",
+      "subject": "Foundations of AI",
+      "semester": "Semester 1",
+      "unit": "Unit 2",
+      "fileType": "PDF",
+      "filename": "FoundationsAI_Unit2_UninformedSearch.pdf",
+      "pages": 13,
+      "size": "1.4 MB",
+      "date": "10 Oct 2026",
+      "timestamp": 1791628800000,
+      "contributor": "Harshvardhan Joshi",
+      "dept": "B.Tech CSE",
+      "savesCount": 64,
+      "status": "approved",
+      "tags": [
+        "ai",
+        "bfs",
+        "dfs",
+        "search"
+      ],
+      "snippet": "BFS: O(bᵈ) Time & Space · Complete & Optimal when step cost = 1",
+      "pagesContent": [
+        {
+          "sectionTag": "CS108 · UNIT 2 LECTURE NOTES",
+          "heading": "2.1 Breadth-First Search vs Depth-First Search",
+          "body": "BFS uses a FIFO queue and explores level-by-level, guaranteeing the shallowest goal. DFS uses a LIFO stack with O(bm) memory but may get trapped in infinite branches.",
+          "codeOrFormula": "IDDFS combines O(bd) space of DFS with completeness of BFS",
+          "subheading": "2.2 Uniform Cost Search (UCS)",
+          "subBody": "UCS expands the node with the lowest cumulative path cost g(n) using a min-priority queue, guaranteeing optimality for positive step costs."
+        }
+      ]
+    },
+    {
+      "id": "java-unit4-pending",
+      "title": "Exception Handling & Custom Exceptions in Java",
+      "description": "Detailed Unit 4 notes covering try-catch-finally blocks, checked vs unchecked exceptions, throws clause, try-with-resources, and custom exception subclasses.",
+      "subject": "Programming in Java",
+      "semester": "Semester 1",
+      "unit": "Unit 4",
+      "fileType": "PDF",
+      "filename": "Java_Unit4_ExceptionHandling.pdf",
+      "pages": 10,
+      "size": "1.5 MB",
+      "date": "19 Oct 2026",
+      "timestamp": 1792406400000,
+      "contributor": "Vikramaditya Rao",
+      "dept": "B.Tech CSE",
+      "savesCount": 0,
+      "status": "pending",
+      "tags": [
+        "java",
+        "exceptions",
+        "try-catch"
+      ],
+      "snippet": "class InvalidMarksException extends Exception { InvalidMarksException(String msg) { super(msg); } }",
+      "pagesContent": [
+        {
+          "sectionTag": "CS102 · UNIT 4 SUBMISSION",
+          "heading": "4.1 Exception Hierarchy & Checked vs Unchecked",
+          "body": "Covers try-catch-finally blocks, checked vs unchecked exceptions, throws clause, and custom exception subclasses extending java.lang.Exception.",
+          "codeOrFormula": "class InvalidMarksException extends Exception {\n  InvalidMarksException(String msg) { super(msg); }\n}",
+          "subheading": "4.2 Try-With-Resources (AutoCloseable)",
+          "subBody": "Resources implementing AutoCloseable declared inside try(...) are automatically closed even when exceptions are thrown."
+        }
+      ]
+    },
+    {
+      "id": "electronics-unit3-pending",
+      "title": "SR, JK & D Flip-Flops Excitation Tables",
+      "description": "Sequential circuit fundamentals: latches vs edge-triggered flip-flops, race-around condition in JK, master-slave configuration, and excitation tables.",
+      "subject": "Digital Electronics",
+      "semester": "Semester 1",
+      "unit": "Unit 3",
+      "fileType": "PDF",
+      "filename": "DigitalElectronics_Unit3_FlipFlops.pdf",
+      "pages": 12,
+      "size": "2.1 MB",
+      "date": "18 Oct 2026",
+      "timestamp": 1792330000000,
+      "contributor": "Priya Deshmukh",
+      "dept": "B.Tech ECE",
+      "savesCount": 0,
+      "status": "pending",
+      "tags": [
+        "flip-flops",
+        "sequential-logic",
+        "jk"
+      ],
+      "snippet": "Q(t+1) = JQ' + K'Q · Characteristic & Excitation Tables for Counters",
+      "pagesContent": [
+        {
+          "sectionTag": "EC104 · UNIT 3 SUBMISSION",
+          "heading": "3.1 Characteristic Equations of Flip-Flops",
+          "body": "Flip-flops are 1-bit bistable memory elements triggered on clock edges. The JK flip-flop eliminates the invalid state S=R=1 of an SR latch.",
+          "codeOrFormula": "D: Q(t+1) = D   |   JK: Q(t+1) = JQ' + K'Q   |   T: Q(t+1) = T ⊕ Q",
+          "subheading": "3.2 Race-Around Condition & Master-Slave JK",
+          "subBody": "When J=K=1 and clock pulse width exceeds propagation delay, output toggles uncontrollably. Master-slave or edge-triggering prevents racing."
+        }
+      ]
+    },
+    {
+      "id": "linalg-unit2-reviewed",
+      "title": "Vector Spaces & Linear Independence",
+      "description": "Axioms of vector spaces, subspaces, span, basis, dimension, and rank-nullity theorem with solved university exam problems.",
+      "subject": "Linear Algebra",
+      "semester": "Semester 1",
+      "unit": "Unit 2",
+      "fileType": "PDF",
+      "filename": "LinearAlgebra_Unit2_VectorSpaces.pdf",
+      "pages": 15,
+      "size": "1.6 MB",
+      "date": "17 Oct 2026",
+      "timestamp": 1792233600000,
+      "contributor": "Karthik Subramanian",
+      "dept": "B.Tech CSE",
+      "savesCount": 76,
+      "status": "approved",
+      "tags": [
+        "vector-spaces",
+        "basis",
+        "rank-nullity"
+      ],
+      "snippet": "rank(A) + nullity(A) = n · Basis & Dimension Theorem",
+      "pagesContent": [
+        {
+          "sectionTag": "MA101 · UNIT 2 LECTURE NOTES",
+          "heading": "2.1 Subspaces & Linear Independence",
+          "body": "A non-empty subset W of vector space V is a subspace if it is closed under vector addition and scalar multiplication.",
+          "codeOrFormula": "c₁v₁ + c₂v₂ + ... + cₖvₖ = 0  ⇒  c₁ = c₂ = ... = cₖ = 0",
+          "subheading": "2.2 Rank-Nullity Theorem",
+          "subBody": "For any m × n matrix A, the sum of the dimension of the column space (rank) and the dimension of the null space (nullity) equals n."
+        }
+      ]
+    }
+  ],
+  "savedNoteIds": [
+    "java-unit2",
+    "linalg-unit3"
+  ],
+  "recentViews": [
+    {
+      "noteId": "java-unit2",
+      "viewedAtLabel": "Viewed just now"
+    },
+    {
+      "noteId": "linalg-unit3",
+      "viewedAtLabel": "Viewed just now"
+    },
+    {
+      "noteId": "ai-unit4",
+      "viewedAtLabel": "3d ago"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1",
+      "noteId": "electronics-unit1",
+      "noteTitle": "Boolean Algebra & Karnaugh Map Simplification",
+      "subject": "Digital Electronics",
+      "unit": "Unit 1",
+      "reason": "Page 4 K-map diagram is cropped on the right edge.",
+      "reportedAt": "19 Oct 2026"
+    },
+    {
+      "id": "rep-2",
+      "noteId": "ai-unit2",
+      "noteTitle": "Uninformed Search Strategies (BFS & DFS)",
+      "subject": "Foundations of AI",
+      "unit": "Unit 2",
+      "reason": "Tagged as Unit 2, but content belongs to Unit 3.",
+      "reportedAt": "18 Oct 2026"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "message": "Your note Object-Oriented Principles & Interfaces in Java was approved by Class Rep.",
+      "timeAgo": "2 hours ago",
+      "read": false
+    },
+    {
+      "id": "notif-2",
+      "message": "New unit added in Linear Algebra · Unit 3.",
+      "timeAgo": "Yesterday",
+      "read": false
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoteNest — Manage Subjects &amp; Units</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1878ce2472e44897===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'oxblood': '#511D2B',
+        'brass': '#B99A62',
+        'on-brass': '#271900',
+        'brass-container': '#F5EAD4',
+        'on-brass-container': '#412D00',
+        'stone': '#D9D0C3',
+        'success': '#2B5B3F',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3EFE7',
+        'on-success-container': '#163B25',
+        'warning': '#8F5B14',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FBF0DC',
+        'on-warning-container': '#4D2F05',
+        'light-primary': '#511D2B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6E3543',
+        'light-on-primary-container': '#FFECEE',
+        'light-secondary': '#745A29',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F5EAD4',
+        'light-on-secondary-container': '#412D00',
+        'light-tertiary': '#524345',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F3DDE0',
+        'light-on-tertiary-container': '#3A2D2F',
+        'light-error': '#9E2A2B',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#F9E2E2',
+        'light-on-error-container': '#5C1314',
+        'light-background': '#F5F0E7',
+        'light-on-background': '#252322',
+        'light-surface': '#F5F0E7',
+        'light-surface-dim': '#E5DDD0',
+        'light-surface-bright': '#FCF9F2',
+        'light-surface-container-lowest': '#FCF9F2',
+        'light-surface-container-low': '#EFE9DF',
+        'light-surface-container': '#E9E2D6',
+        'light-surface-container-high': '#E1D9CB',
+        'light-surface-container-highest': '#D9D0C3',
+        'light-on-surface': '#252322',
+        'light-surface-variant': '#E7DFD3',
+        'light-on-surface-variant': '#57524C',
+        'light-outline': '#6B655D',
+        'light-outline-variant': '#D9D0C3',
+        'light-inverse-surface': '#252322',
+        'light-inverse-on-surface': '#F5F0E7',
+        'light-inverse-primary': '#E296A6',
+        'dark-primary': '#E296A6',
+        'dark-on-primary': '#390918',
+        'dark-primary-container': '#511D2B',
+        'dark-on-primary-container': '#FFECEE',
+        'dark-secondary': '#E4C286',
+        'dark-on-secondary': '#271900',
+        'dark-secondary-container': '#5A4313',
+        'dark-on-secondary-container': '#FFEFD7',
+        'dark-tertiary': '#D6C1C4',
+        'dark-on-tertiary': '#24181B',
+        'dark-tertiary-container': '#524345',
+        'dark-on-tertiary-container': '#F3DDE0',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1817',
+        'dark-on-background': '#EFE9DF',
+        'dark-surface': '#1A1817',
+        'dark-surface-dim': '#1A1817',
+        'dark-surface-bright': '#32302B',
+        'dark-surface-container-lowest': '#141211',
+        'dark-surface-container-low': '#22201E',
+        'dark-surface-container': '#282523',
+        'dark-surface-container-high': '#32302B',
+        'dark-surface-container-highest': '#3D3A35',
+        'dark-on-surface': '#EFE9DF',
+        'dark-surface-variant': '#3A3632',
+        'dark-on-surface-variant': '#CAC6BE',
+        'dark-outline': '#949089',
+        'dark-outline-variant': '#494740',
+        'dark-inverse-surface': '#EFE9DF',
+        'dark-inverse-on-surface': '#252322',
+        'dark-inverse-primary': '#511D2B',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['42px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'headline-sm': ['21px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,400&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col md:flex-row">
+    <!-- Role-Based Moderator Oxblood Sidebar (Desktop) -->
+    <aside class="hidden md:flex md:w-[260px] shrink-0 bg-oxblood text-light-on-primary flex-col justify-between sticky top-0 h-screen border-r border-oxblood z-30">
+      <div class="flex flex-col gap-gutter-lg p-gutter-lg">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm pb-gutter-md border-b border-light-on-primary/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brass rounded">
+          <svg width="30" height="30" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="24" height="22" rx="4" fill="#FCF9F2" fill-opacity="0.12" stroke="#B99A62" stroke-width="1.2"></rect>
+            <path d="M8 9.5C8 8.95 8.45 8.5 9 8.5H13.5V19.5H9C8.45 19.5 8 19.05 8 18.5V9.5Z" fill="#FCF9F2"></path>
+            <path d="M14.5 8.5H19C19.55 8.5 20 8.95 20 9.5V18.5C20 19.05 19.55 19.5 19 19.5H14.5V8.5Z" fill="#B99A62"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-primary leading-none">NoteNest</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-brass mt-0.5">Moderator Portal</span>
+          </div>
+        </a>
+        <nav aria-label="Moderator navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="../browse-notes/BrowseNotes.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">library_books</span>
+            <span data-design-text-token="label-lg">Browse Notes</span>
+          </a>
+          <a href="../moderator-review/ModeratorReview.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded text-light-on-primary/85 hover:text-light-on-primary hover:bg-light-primary-container/60 font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+            <span data-design-text-token="label-lg">Moderator Review</span>
+          </a>
+          <a href="../manage-curriculum/ManageSubjectsUnits.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-light-primary-container text-light-on-primary border-l-2 border-brass font-label text-label-md">
+            <span class="material-symbols-outlined text-[18px] text-brass shrink-0" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-md">Manage Subjects &amp; Units</span>
+          </a>
+        </nav>
+      </div>
+      <div class="p-gutter-lg border-t border-light-on-primary/15 flex flex-col gap-gutter-sm">
+        <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-brass-container text-on-brass-container font-label text-label-sm self-start">
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified_user</span>
+          <span>Class Rep · Moderator</span>
+        </span>
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-brass text-on-brass flex items-center justify-center font-label text-label-md shrink-0" aria-hidden="true">KV</div>
+            <div class="flex flex-col min-w-0">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary leading-tight">Kavya Iyer</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary/75 leading-tight">CSE Class Rep</span>
+            </div>
+          </div>
+          <a href="../login/LoginSignUp.html" aria-label="Sign out" title="Sign out" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-primary/75 hover:text-light-on-primary hover:bg-light-primary-container/60 transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Mobile Oxblood Header (< 768px) -->
+    <header class="md:hidden sticky top-0 z-30 bg-oxblood text-light-on-primary border-b border-light-on-primary/15">
+      <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+        <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm rounded">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="3" width="24" height="22" rx="4" fill="#FCF9F2" fill-opacity="0.12" stroke="#B99A62" stroke-width="1.2"></rect>
+            <path d="M8 9.5C8 8.95 8.45 8.5 9 8.5H13.5V19.5H9C8.45 19.5 8 19.05 8 18.5V9.5Z" fill="#FCF9F2"></path>
+            <path d="M14.5 8.5H19C19.55 8.5 20 8.95 20 9.5V18.5C20 19.05 19.55 19.5 19 19.5H14.5V8.5Z" fill="#B99A62"></path>
+          </svg>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-primary leading-none">NoteNest · Moderator</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-on-primary/25 text-light-on-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden border-t border-light-on-primary/15 bg-oxblood px-gutter-md py-gutter-md flex-col gap-gutter-xs">
+        <a href="../home-dashboard/HomeDashboard.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Home</a>
+        <a href="../browse-notes/BrowseNotes.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Browse Notes</a>
+        <a href="../moderator-review/ModeratorReview.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/85 font-label text-label-lg">Moderator Review</a>
+        <a href="../manage-curriculum/ManageSubjectsUnits.html" aria-current="page" class="px-gutter-md py-gutter-sm rounded bg-light-primary-container text-light-on-primary border-l-2 border-brass font-label text-label-lg">Manage Subjects &amp; Units</a>
+        <a href="../login/LoginSignUp.html" class="px-gutter-md py-gutter-sm rounded text-light-on-primary/75 font-label text-label-md border-t border-light-on-primary/15 mt-gutter-xs pt-gutter-sm">Sign out</a>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 max-w-[1120px] w-full mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-lg">
+      <!-- Page Header -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">AUTHORIZED CURRICULUM CONTROLS</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Manage Subjects &amp; Units</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Add, rename, or remove semesters, subjects, and syllabus units. Changes sync to Upload Notes immediately.</p>
+        </div>
+        <div id="status-toast" role="status" class="hidden items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+          <span id="status-toast-text">Changes saved</span>
+        </div>
+      </div>
+
+      <!-- 1. Semester Management -->
+      <section aria-labelledby="semesters-heading" class="bg-light-surface-container-lowest border border-light-outline-variant border-t-2 border-t-brass rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="semesters-heading" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Semester Management</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Define active academic semesters and associate subjects with them.</p>
+          </div>
+          <form id="add-semester-form" class="flex items-center gap-gutter-xs">
+            <input id="new-semester-input" type="text" placeholder="e.g., Semester 4" class="px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface focus:border-light-primary">
+            <button type="submit" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md shrink-0">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+              <span>Add Semester</span>
+            </button>
+          </form>
+        </div>
+        <div id="semester-list" class="flex flex-wrap gap-gutter-sm"></div>
+      </section>
+
+      <!-- 2. Subject & Unit Management Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <!-- Subject Management (6 cols) -->
+        <section aria-labelledby="subjects-mgmt-heading" class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <h2 id="subjects-mgmt-heading" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Subject Management</h2>
+            <button id="toggle-add-subject" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+              <span>Add New Subject</span>
+            </button>
+          </div>
+
+          <!-- Searchable Subject Input -->
+          <label class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-gutter-sm text-light-on-surface-variant text-[18px] pointer-events-none" aria-hidden="true">search</span>
+            <input id="subject-search" type="search" placeholder="Search subjects by name or code…" class="w-full pl-9 pr-gutter-md py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-md text-light-on-surface focus:border-light-primary">
+          </label>
+
+          <!-- Add New Subject Inline Form -->
+          <form id="add-subject-form" class="hidden bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md flex-col gap-gutter-sm">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">New Subject Details</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+              <input id="new-subj-name" type="text" placeholder="Subject name (e.g., Operating Systems)" class="sm:col-span-2 px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+              <input id="new-subj-code" type="text" placeholder="Code (e.g., CS204)" class="px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Associate with Semesters:</span>
+              <div id="new-subj-sems" class="flex flex-wrap gap-gutter-sm"></div>
+            </div>
+            <span id="err-new-subj" class="hidden font-body text-body-sm text-light-error">Please enter a subject name and select at least one semester.</span>
+            <div class="flex justify-end gap-gutter-xs">
+              <button id="cancel-add-subject" type="button" class="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant font-label text-label-md">Cancel</button>
+              <button type="submit" class="px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-label-md">Save Subject</button>
+            </div>
+          </form>
+
+          <!-- Subject List -->
+          <div id="subject-list" class="flex flex-col gap-gutter-sm"></div>
+        </section>
+
+        <!-- Unit Management (6 cols) -->
+        <section aria-labelledby="units-mgmt-heading" class="lg:col-span-6 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="units-mgmt-heading" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">Unit Management</h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Select a subject and semester to add, rename, or remove syllabus units.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Subject</span>
+              <select id="unit-subj-select" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface"></select>
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Semester</span>
+              <select id="unit-sem-select" class="w-full px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-md text-light-on-surface"></select>
+            </label>
+          </div>
+
+          <!-- Units List -->
+          <div id="unit-list" class="flex flex-col gap-gutter-sm"></div>
+
+          <!-- Add New Unit Form -->
+          <form id="add-unit-form" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+            <span data-design-text-token="title-sm" class="font-title text-title-sm text-light-on-surface">Add New Unit</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+              <input id="new-unit-num" type="text" placeholder="Unit 6" class="px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+              <input id="new-unit-name" type="text" placeholder="Unit topic (e.g., File I/O &amp; Streams)" class="sm:col-span-2 px-gutter-sm py-gutter-xs rounded bg-light-surface border border-light-outline-variant text-body-sm text-light-on-surface">
+            </div>
+            <span id="err-new-unit" class="hidden font-body text-body-sm text-light-error">Please enter both a unit number and topic name.</span>
+            <div class="flex justify-end">
+              <button type="submit" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+                <span>Add Unit</span>
+              </button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', () => {
+          const open = !mobileNav.classList.contains('hidden');
+          mobileNav.classList.toggle('hidden', open);
+          mobileNav.classList.toggle('flex', !open);
+        });
+      }
+
+      const DEFAULT_DATA = {
+        semesters: ['Semester 1', 'Semester 2', 'Semester 3'],
+        subjects: [
+          {
+            id: 'java',
+            name: 'Programming in Java',
+            code: 'CS102',
+            semesters: ['Semester 1', 'Semester 2'],
+            units: {
+              'Semester 1': [
+                { num: 'Unit 1', name: 'Java Fundamentals & Control Flow' },
+                { num: 'Unit 2', name: 'OOP Principles & Interfaces' },
+                { num: 'Unit 3', name: 'Packages & Collections' },
+                { num: 'Unit 4', name: 'Exception Handling' }
+              ],
+              'Semester 2': [
+                { num: 'Unit 1', name: 'Multithreading & Concurrency' }
+              ]
+            }
+          },
+          {
+            id: 'linalg',
+            name: 'Linear Algebra',
+            code: 'MA101',
+            semesters: ['Semester 1'],
+            units: {
+              'Semester 1': [
+                { num: 'Unit 1', name: 'Systems of Linear Equations' },
+                { num: 'Unit 2', name: 'Vector Spaces & Linear Independence' },
+                { num: 'Unit 3', name: 'Eigenvalues & Diagonalization' }
+              ]
+            }
+          },
+          {
+            id: 'electronics',
+            name: 'Digital Electronics',
+            code: 'EC104',
+            semesters: ['Semester 1'],
+            units: {
+              'Semester 1': [
+                { num: 'Unit 1', name: 'Boolean Algebra & K-Maps' },
+                { num: 'Unit 2', name: 'Combinational Circuits' },
+                { num: 'Unit 3', name: 'Flip-Flops & Sequential Logic' }
+              ]
+            }
+          },
+          {
+            id: 'ai',
+            name: 'Foundations of AI',
+            code: 'CS108',
+            semesters: ['Semester 1', 'Semester 3'],
+            units: {
+              'Semester 1': [
+                { num: 'Unit 4', name: 'Informed Search & A*' },
+                { num: 'Unit 5', name: 'Propositional Logic' }
+              ],
+              'Semester 3': [
+                { num: 'Unit 1', name: 'Bayesian Networks' }
+              ]
+            }
+          }
+        ]
+      };
+
+      let store = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      try {
+        const saved = localStorage.getItem('notenest_curriculum_v1');
+        if (saved) store = JSON.parse(saved);
+      } catch (e) {}
+
+      function persist(msg) {
+        try { localStorage.setItem('notenest_curriculum_v1', JSON.stringify(store)); } catch (e) {}
+        if (msg) {
+          const toast = document.getElementById('status-toast');
+          document.getElementById('status-toast-text').textContent = msg;
+          toast.classList.remove('hidden');
+          toast.classList.add('inline-flex');
+          setTimeout(() => { toast.classList.add('hidden'); toast.classList.remove('inline-flex'); }, 2600);
+        }
+      }
+
+      function renderSemesters() {
+        const container = document.getElementById('semester-list');
+        container.innerHTML = '';
+        store.semesters.forEach((sem, idx) => {
+          const pill = document.createElement('div');
+          pill.className = 'inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant';
+          pill.innerHTML = `
+            <span class="sem-label font-label text-label-md text-light-on-surface">${sem}</span>
+            <button type="button" aria-label="Edit ${sem}" class="edit-sem text-light-on-surface-variant hover:text-light-primary"><span class="material-symbols-outlined text-[15px]">edit</span></button>
+            <button type="button" aria-label="Remove ${sem}" class="del-sem text-light-on-surface-variant hover:text-light-error"><span class="material-symbols-outlined text-[15px]">close</span></button>
+          `;
+          pill.querySelector('.edit-sem').addEventListener('click', () => {
+            const next = prompt('Rename semester:', sem);
+            if (next && next.trim()) {
+              const old = store.semesters[idx];
+              const trimmed = next.trim();
+              store.semesters[idx] = trimmed;
+              store.subjects.forEach((s) => {
+                s.semesters = s.semesters.map((x) => (x === old ? trimmed : x));
+                if (s.units[old]) { s.units[trimmed] = s.units[old]; delete s.units[old]; }
+              });
+              persist(`Updated "${trimmed}"`);
+              renderAll();
+            }
+          });
+          pill.querySelector('.del-sem').addEventListener('click', () => {
+            if (store.semesters.length <= 1) return;
+            store.semesters.splice(idx, 1);
+            store.subjects.forEach((s) => {
+              s.semesters = s.semesters.filter((x) => x !== sem);
+              delete s.units[sem];
+            });
+            persist(`Removed "${sem}"`);
+            renderAll();
+          });
+          container.appendChild(pill);
+        });
+
+        const checks = document.getElementById('new-subj-sems');
+        checks.innerHTML = '';
+        store.semesters.forEach((sem) => {
+          const lbl = document.createElement('label');
+          lbl.className = 'inline-flex items-center gap-gutter-xs font-body text-body-sm text-light-on-surface';
+          lbl.innerHTML = `<input type="checkbox" value="${sem}" checked class="rounded border-light-outline-variant text-light-primary"> <span>${sem}</span>`;
+          checks.appendChild(lbl);
+        });
+      }
+
+      function renderSubjects() {
+        const q = (document.getElementById('subject-search').value || '').toLowerCase();
+        const list = document.getElementById('subject-list');
+        list.innerHTML = '';
+        const filtered = store.subjects.filter((s) => s.name.toLowerCase().includes(q) || s.code.toLowerCase().includes(q));
+
+        if (filtered.length === 0) {
+          list.innerHTML = `<div class="p-gutter-md rounded border border-dashed border-light-outline-variant text-center font-body text-body-sm text-light-on-surface-variant">No matching subjects. Click <strong>Add New Subject</strong> above to create one.</div>`;
+        }
+
+        filtered.forEach((subj) => {
+          const card = document.createElement('div');
+          card.className = 'bg-light-surface border border-light-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm';
+          card.innerHTML = `
+            <div class="view-row flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col">
+                <span class="font-title text-title-sm text-light-on-surface">${subj.name}</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant">${subj.code} · ${subj.semesters.join(', ') || 'No semester'}</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <button type="button" class="edit-subj-btn px-gutter-sm py-0.5 rounded border border-light-outline-variant text-light-on-surface hover:border-light-primary font-label text-label-sm">Edit</button>
+                <button type="button" class="del-subj-btn px-gutter-sm py-0.5 rounded border border-light-outline-variant text-light-error hover:bg-light-error-container font-label text-label-sm">Delete</button>
+              </div>
+            </div>
+            <div class="edit-row hidden flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+              <div class="grid grid-cols-3 gap-gutter-xs">
+                <input type="text" value="${subj.name}" class="edit-name col-span-2 px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-sm">
+                <input type="text" value="${subj.code}" class="edit-code px-gutter-sm py-gutter-xs rounded bg-light-surface-container-lowest border border-light-outline-variant text-body-sm">
+              </div>
+              <div class="flex justify-end gap-gutter-xs">
+                <button type="button" class="cancel-edit-btn px-gutter-sm py-0.5 rounded border border-light-outline-variant font-label text-label-sm">Cancel</button>
+                <button type="button" class="save-edit-btn px-gutter-sm py-0.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">Save Changes</button>
+              </div>
+            </div>
+          `;
+
+          const editRow = card.querySelector('.edit-row');
+          card.querySelector('.edit-subj-btn').addEventListener('click', () => {
+            editRow.classList.toggle('hidden');
+            editRow.classList.toggle('flex');
+          });
+          card.querySelector('.cancel-edit-btn').addEventListener('click', () => {
+            editRow.classList.add('hidden');
+            editRow.classList.remove('flex');
+          });
+          card.querySelector('.save-edit-btn').addEventListener('click', () => {
+            const newName = card.querySelector('.edit-name').value.trim();
+            const newCode = card.querySelector('.edit-code').value.trim();
+            if (!newName) return;
+            subj.name = newName;
+            subj.code = newCode || subj.code;
+            persist(`Saved "${subj.name}"`);
+            renderAll();
+          });
+          card.querySelector('.del-subj-btn').addEventListener('click', () => {
+            store.subjects = store.subjects.filter((s) => s.id !== subj.id);
+            persist(`Deleted "${subj.name}"`);
+            renderAll();
+          });
+          list.appendChild(card);
+        });
+      }
+
+      function renderUnitSelectorsAndList() {
+        const subjSel = document.getElementById('unit-subj-select');
+        const semSel = document.getElementById('unit-sem-select');
+        const prevSubj = subjSel.value;
+        subjSel.innerHTML = '';
+        store.subjects.forEach((s) => {
+          const opt = document.createElement('option');
+          opt.value = s.id;
+          opt.textContent = s.name;
+          subjSel.appendChild(opt);
+        });
+        if (prevSubj && store.subjects.some((s) => s.id === prevSubj)) subjSel.value = prevSubj;
+
+        const activeSubj = store.subjects.find((s) => s.id === subjSel.value) || store.subjects[0];
+        const prevSem = semSel.value;
+        semSel.innerHTML = '';
+        const availSems = activeSubj ? (activeSubj.semesters.length ? activeSubj.semesters : store.semesters) : store.semesters;
+        availSems.forEach((sem) => {
+          const opt = document.createElement('option');
+          opt.value = sem;
+          opt.textContent = sem;
+          semSel.appendChild(opt);
+        });
+        if (prevSem && availSems.includes(prevSem)) semSel.value = prevSem;
+
+        renderUnitsForSelection();
+      }
+
+      function renderUnitsForSelection() {
+        const subjId = document.getElementById('unit-subj-select').value;
+        const sem = document.getElementById('unit-sem-select').value;
+        const subj = store.subjects.find((s) => s.id === subjId);
+        const list = document.getElementById('unit-list');
+        list.innerHTML = '';
+        if (!subj || !sem) return;
+
+        const units = subj.units[sem] || [];
+        if (units.length === 0) {
+          list.innerHTML = `<div class="bg-light-surface-container-lowest border border-dashed border-light-outline-variant rounded p-gutter-md text-center font-body text-body-sm text-light-on-surface-variant">No units added for ${subj.name} · ${sem} yet.</div>`;
+          return;
+        }
+
+        units.forEach((u, idx) => {
+          const row = document.createElement('div');
+          row.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-sm flex flex-col gap-gutter-xs';
+          row.innerHTML = `
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="font-mono text-mono-sm text-light-primary shrink-0">${u.num}</span>
+                <span class="font-body text-body-md text-light-on-surface truncate">${u.name}</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <button type="button" class="edit-u-btn px-gutter-xs py-0.5 rounded border border-light-outline-variant font-label text-label-sm hover:border-light-primary">Edit</button>
+                <button type="button" class="del-u-btn px-gutter-xs py-0.5 rounded border border-light-outline-variant text-light-error font-label text-label-sm">Remove</button>
+              </div>
+            </div>
+            <div class="edit-u-row hidden items-center gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+              <input type="text" value="${u.num}" class="u-num w-24 px-gutter-xs py-1 rounded bg-light-surface border border-light-outline-variant text-body-sm">
+              <input type="text" value="${u.name}" class="u-name flex-1 px-gutter-xs py-1 rounded bg-light-surface border border-light-outline-variant text-body-sm">
+              <button type="button" class="save-u-btn px-gutter-sm py-1 rounded bg-light-primary text-light-on-primary font-label text-label-sm">Save</button>
+              <button type="button" class="cancel-u-btn px-gutter-sm py-1 rounded border border-light-outline-variant font-label text-label-sm">Cancel</button>
+            </div>
+          `;
+          const editRow = row.querySelector('.edit-u-row');
+          row.querySelector('.edit-u-btn').addEventListener('click', () => {
+            editRow.classList.toggle('hidden');
+            editRow.classList.toggle('flex');
+          });
+          row.querySelector('.cancel-u-btn').addEventListener('click', () => {
+            editRow.classList.add('hidden');
+            editRow.classList.remove('flex');
+          });
+          row.querySelector('.save-u-btn').addEventListener('click', () => {
+            const n = row.querySelector('.u-num').value.trim();
+            const t = row.querySelector('.u-name').value.trim();
+            if (!n || !t) return;
+            units[idx] = { num: n, name: t };
+            persist(`Updated ${n}`);
+            renderUnitsForSelection();
+          });
+          row.querySelector('.del-u-btn').addEventListener('click', () => {
+            units.splice(idx, 1);
+            persist('Unit removed');
+            renderUnitsForSelection();
+          });
+          list.appendChild(row);
+        });
+      }
+
+      function renderAll() {
+        renderSemesters();
+        renderSubjects();
+        renderUnitSelectorsAndList();
+      }
+
+      document.getElementById('add-semester-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const inp = document.getElementById('new-semester-input');
+        const val = inp.value.trim();
+        if (!val || store.semesters.includes(val)) return;
+        store.semesters.push(val);
+        inp.value = '';
+        persist(`Added "${val}"`);
+        renderAll();
+      });
+
+      const addSubjForm = document.getElementById('add-subject-form');
+      document.getElementById('toggle-add-subject').addEventListener('click', () => {
+        addSubjForm.classList.toggle('hidden');
+        addSubjForm.classList.toggle('flex');
+      });
+      document.getElementById('cancel-add-subject').addEventListener('click', () => {
+        addSubjForm.classList.add('hidden');
+        addSubjForm.classList.remove('flex');
+      });
+      addSubjForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('new-subj-name').value.trim();
+        const code = document.getElementById('new-subj-code').value.trim() || 'GEN101';
+        const sems = Array.from(document.querySelectorAll('#new-subj-sems input:checked')).map((c) => c.value);
+        const err = document.getElementById('err-new-subj');
+        if (!name || sems.length === 0) {
+          err.classList.remove('hidden');
+          return;
+        }
+        err.classList.add('hidden');
+        store.subjects.push({ id: 'subj_' + Date.now(), name, code, semesters: sems, units: {} });
+        document.getElementById('new-subj-name').value = '';
+        document.getElementById('new-subj-code').value = '';
+        addSubjForm.classList.add('hidden');
+        addSubjForm.classList.remove('flex');
+        persist(`Added subject "${name}"`);
+        renderAll();
+      });
+
+      document.getElementById('subject-search').addEventListener('input', renderSubjects);
+      document.getElementById('unit-subj-select').addEventListener('change', renderUnitSelectorsAndList);
+      document.getElementById('unit-sem-select').addEventListener('change', renderUnitsForSelection);
+
+      document.getElementById('add-unit-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const num = document.getElementById('new-unit-num').value.trim();
+        const name = document.getElementById('new-unit-name').value.trim();
+        const err = document.getElementById('err-new-unit');
+        if (!num || !name) {
+          err.classList.remove('hidden');
+          return;
+        }
+        err.classList.add('hidden');
+        const subj = store.subjects.find((s) => s.id === document.getElementById('unit-subj-select').value);
+        const sem = document.getElementById('unit-sem-select').value;
+        if (subj && sem) {
+          subj.units[sem] = subj.units[sem] || [];
+          subj.units[sem].push({ num, name });
+          document.getElementById('new-unit-num').value = '';
+          document.getElementById('new-unit-name').value = '';
+          persist(`Added ${num} to ${subj.name}`);
+          renderUnitsForSelection();
+        }
+      });
+
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>
